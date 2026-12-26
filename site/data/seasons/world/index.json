@@ -2,24 +2,6 @@
  "season_start_month": 10,
  "stations": [
   {
-   "slug": "mf-65388406",
-   "station_id": "65388406:FR:MFHN",
-   "resort": "Saint-Lary",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025"
-   ],
-   "latest_total": 183.5
-  },
-  {
    "slug": "mf-65481400",
    "station_id": "65481400:FR:MFHN",
    "resort": "Grand Tourmalet",
@@ -55,7 +37,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 39.0
+   "latest_total": 40.2
   },
   {
    "slug": "chmi-11605",
@@ -75,7 +57,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 38.2
+   "latest_total": 39.0
   },
   {
    "slug": "chmi-11643",
@@ -95,7 +77,26 @@
     "2025",
     "2026"
    ],
-   "latest_total": 29.9
+   "latest_total": 30.7
+  },
+  {
+   "slug": "mf-65388406",
+   "station_id": "65388406:FR:MFHN",
+   "resort": "Saint-Lary",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 0.0
   }
  ]
 }

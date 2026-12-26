@@ -792,5 +792,35 @@
    "house-gbm": 19.28,
    "open-powder-ml": 4.41
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "SN55290:NO:FROST",
+   "resort": "Sognefjellhytta",
+   "inches": 3.1
+  },
+  "qc": {
+   "station_horizons_valid": 584,
+   "station_horizons_voided": 49
+  },
+  "teams": {
+   "baseline-aifs": -2.99,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 10.88,
+   "baseline-ecmwf": 9.0,
+   "baseline-gem": -36.43,
+   "baseline-gfs": 12.54,
+   "baseline-icon": 15.6,
+   "baseline-openmeteo": 11.54,
+   "baseline-persistence": -67.75,
+   "baseline-ukmo": 13.81,
+   "baseline-zeros": -3.23,
+   "deep-powder": 29.0,
+   "house-analog": 8.34,
+   "house-blend": 6.22,
+   "house-gbm": 13.78,
+   "open-powder-ml": 10.28
+  }
  }
 ]

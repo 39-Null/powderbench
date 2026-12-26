@@ -1398,5 +1398,37 @@
    "open-powder-ensemble": 18.44,
    "open-powder-ml": 18.85
   }
+ },
+ {
+  "round_id": "2026-12-22",
+  "biggest_24h": {
+   "station_id": "07886:FR:NIVO",
+   "resort": "Villard de Lans - Corren\u00e7on (1 km)",
+   "inches": 6.3
+  },
+  "qc": {
+   "station_horizons_valid": 1760,
+   "station_horizons_voided": 379
+  },
+  "teams": {
+   "baseline-aifs": 2.21,
+   "baseline-arome": -3.72,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 13.02,
+   "baseline-ecmwf": 29.15,
+   "baseline-gem": 16.88,
+   "baseline-gfs": -10.52,
+   "baseline-icon": 37.15,
+   "baseline-openmeteo": 37.39,
+   "baseline-persistence": -454.07,
+   "baseline-ukmo": -4.06,
+   "baseline-zeros": -10.69,
+   "deep-powder": 24.7,
+   "house-analog": 17.64,
+   "house-blend": 40.45,
+   "house-gbm": 30.75,
+   "open-powder-ensemble": 4.04,
+   "open-powder-ml": 22.85
+  }
  }
 ]

@@ -2248,5 +2248,37 @@
    "open-powder-ensemble": 46.76,
    "open-powder-ml": 39.02
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "1F03P:BC:MSNT",
+   "resort": "Park Mountain",
+   "inches": 28.7
+  },
+  "qc": {
+   "station_horizons_valid": 2889,
+   "station_horizons_voided": 222
+  },
+  "teams": {
+   "baseline-aifs": -9.42,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": -21.84,
+   "baseline-ecmwf": -16.66,
+   "baseline-gem": -88.91,
+   "baseline-gfs": -80.23,
+   "baseline-icon": -37.0,
+   "baseline-nbm": -93.91,
+   "baseline-ndfd": -51.15,
+   "baseline-openmeteo": -54.17,
+   "baseline-ukmo": -57.7,
+   "baseline-zeros": -35.05,
+   "deep-powder": 20.19,
+   "house-analog": 1.73,
+   "house-blend": -38.35,
+   "house-gbm": 0.08,
+   "open-powder-ensemble": -21.96,
+   "open-powder-ml": -11.27
+  }
  }
 ]

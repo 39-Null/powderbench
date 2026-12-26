@@ -1,0 +1,9059 @@
+{
+ "round_id": "2026-12-20",
+ "league": "observers",
+ "resolved_utc": "2026-12-26T16:23:03+00:00",
+ "observations_72h": null,
+ "qc": {
+  "station_horizons_valid": 903,
+  "station_horizons_voided": 4002
+ },
+ "biggest_24h": {
+  "station_id": "US1VTCH0007:VT:GHCND",
+  "resort": "Cochran's Ski Area (8 km)",
+  "inches": 15.0
+ },
+ "teams": {
+  "baseline-aifs": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7159,
+   "rmse": 1.6136,
+   "bias": -0.3064,
+   "mae_by_horizon": {
+    "24": 0.5836,
+    "48": 1.0717,
+    "72": 1.649
+   },
+   "powder_score": 27.03,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4388,
+     "powder_score": 10.07,
+     "bias": -0.2853
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.4177,
+     "powder_score": 21.69,
+     "bias": -0.3833
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0632,
+     "powder_score": null,
+     "bias": 0.0632
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0365,
+     "powder_score": 3.44,
+     "bias": -0.7122
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0002,
+     "powder_score": null,
+     "bias": 0.0002
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0681,
+     "powder_score": null,
+     "bias": 0.0681
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.533,
+     "powder_score": 3.65,
+     "bias": -2.4563
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4638,
+     "powder_score": 4.67,
+     "bias": -0.4406
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.2865,
+     "powder_score": -2.92,
+     "bias": -1.0805
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.0354,
+     "powder_score": 0.44,
+     "bias": -0.463
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0352,
+     "powder_score": null,
+     "bias": 0.0352
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1733,
+     "powder_score": 11.46,
+     "bias": -0.1219
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0901,
+     "powder_score": 86.36,
+     "bias": 0.0901
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.1012,
+     "powder_score": null,
+     "bias": 0.1012
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.002,
+     "powder_score": null,
+     "bias": 0.002
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0033,
+     "powder_score": null,
+     "bias": 0.0033
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.545,
+     "powder_score": 9.63,
+     "bias": -1.5218
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.269,
+     "powder_score": 33.7,
+     "bias": -2.2688
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0049,
+     "powder_score": null,
+     "bias": 0.0049
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.9758,
+     "powder_score": 38.68,
+     "bias": -1.9758
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.005,
+     "powder_score": null,
+     "bias": 0.005
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.028,
+     "powder_score": null,
+     "bias": 0.028
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.1492,
+     "powder_score": 44.38,
+     "bias": -1.4787
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1277,
+     "powder_score": -2751.67,
+     "bias": 0.1277
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0076,
+     "powder_score": null,
+     "bias": 0.0076
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.678,
+     "powder_score": 15.25,
+     "bias": -0.678
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2628,
+     "powder_score": 2.55,
+     "bias": -0.2121
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.006,
+     "powder_score": null,
+     "bias": 0.006
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0483,
+     "powder_score": null,
+     "bias": 0.0483
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1823,
+     "powder_score": null,
+     "bias": 0.1823
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0113,
+     "powder_score": null,
+     "bias": 0.0113
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.1933,
+     "powder_score": 77.2,
+     "bias": -1.1933
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.184,
+     "powder_score": null,
+     "bias": 0.184
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0988,
+     "powder_score": null,
+     "bias": 0.0988
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 7.118,
+     "powder_score": 18.18,
+     "bias": -7.118
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.827,
+     "powder_score": -27.23,
+     "bias": -0.367
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.391,
+     "powder_score": -134.6,
+     "bias": 0.391
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0936,
+     "powder_score": null,
+     "bias": 0.0936
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.5533,
+     "powder_score": -203.27,
+     "bias": 0.4483
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.661,
+     "powder_score": 17.38,
+     "bias": 0.461
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1758,
+     "powder_score": -127.53,
+     "bias": 0.0213
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0916,
+     "powder_score": -5.3,
+     "bias": -0.0655
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8553,
+     "powder_score": 6.01,
+     "bias": -0.8297
+    }
+   },
+   "late": false
+  },
+  "baseline-climatology": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.981,
+   "rmse": 2.1875,
+   "bias": -0.381,
+   "mae_by_horizon": {
+    "24": 0.5742,
+    "48": 2.3481,
+    "72": 3.2153
+   },
+   "powder_score": 0.0,
+   "n_skill": 50,
+   "pinball": 0.3889,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0462,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 897,
+     "coverage": 0.9934,
+     "mae": 0.4889,
+     "powder_score": 0.0,
+     "bias": -0.4477
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5333,
+     "powder_score": 0.0,
+     "bias": -0.5333
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0734,
+     "powder_score": 0.0,
+     "bias": -1.0734
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 34,
+     "coverage": 0.9714,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.6667,
+     "powder_score": 0.0,
+     "bias": -3.6667
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 31,
+     "coverage": 0.9688,
+     "mae": 0.4452,
+     "powder_score": 0.0,
+     "bias": -0.4452
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.25,
+     "powder_score": 0.0,
+     "bias": -1.25
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.04,
+     "powder_score": 0.0,
+     "bias": -1.04
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 6,
+     "coverage": 0.8571,
+     "mae": 0.2167,
+     "powder_score": 0.0,
+     "bias": -0.2167
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.6604,
+     "powder_score": 0.0,
+     "bias": 0.6604
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 32,
+     "coverage": 0.9697,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.7096,
+     "powder_score": 0.0,
+     "bias": -1.7058
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.4222,
+     "powder_score": 0.0,
+     "bias": -3.4222
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.2222,
+     "powder_score": 0.0,
+     "bias": -3.2222
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 5.6625,
+     "powder_score": 0.0,
+     "bias": -5.6625
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 65,
+     "coverage": 0.9701,
+     "mae": 0.0046,
+     "powder_score": 0.0,
+     "bias": 0.0046
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2697,
+     "powder_score": 0.0,
+     "bias": -0.2455
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 5.2333,
+     "powder_score": 0.0,
+     "bias": -5.2333
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 8.7,
+     "powder_score": 0.0,
+     "bias": -8.7
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.65,
+     "powder_score": 0.0,
+     "bias": -0.65
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1667,
+     "powder_score": 0.0,
+     "bias": 0.1667
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.1824,
+     "powder_score": 0.0,
+     "bias": -0.1419
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0773,
+     "powder_score": 0.0,
+     "bias": -0.0773
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.12,
+     "powder_score": 0.0,
+     "bias": -0.08
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": 0.0,
+     "bias": -0.087
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.91,
+     "powder_score": 0.0,
+     "bias": -0.858
+    }
+   },
+   "late": false
+  },
+  "baseline-consensus": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7331,
+   "rmse": 1.4483,
+   "bias": -0.1402,
+   "mae_by_horizon": {
+    "24": 0.5618,
+    "48": 1.2177,
+    "72": 1.8873
+   },
+   "powder_score": 25.27,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4275,
+     "powder_score": 12.35,
+     "bias": -0.295
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.4588,
+     "powder_score": 13.97,
+     "bias": -0.4588
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1054,
+     "powder_score": null,
+     "bias": 0.1054
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0267,
+     "powder_score": 4.35,
+     "bias": -0.7506
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0123,
+     "powder_score": null,
+     "bias": 0.0123
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.3843,
+     "powder_score": 7.7,
+     "bias": -1.1703
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4763,
+     "powder_score": 1.61,
+     "bias": -0.4742
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.5555,
+     "powder_score": -24.44,
+     "bias": -0.3935
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.405,
+     "powder_score": -35.1,
+     "bias": 0.187
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0604,
+     "powder_score": null,
+     "bias": 0.0604
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1893,
+     "powder_score": 0.46,
+     "bias": -0.1759
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0274,
+     "powder_score": 95.84,
+     "bias": 0.0274
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2561,
+     "powder_score": null,
+     "bias": 0.2561
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.638,
+     "powder_score": 4.19,
+     "bias": -1.6228
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.1533,
+     "powder_score": 37.08,
+     "bias": -2.1533
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.8852,
+     "powder_score": 41.49,
+     "bias": -1.7057
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0256,
+     "powder_score": null,
+     "bias": 0.0256
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.5075,
+     "powder_score": 38.06,
+     "bias": -1.5145
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0784,
+     "powder_score": -1650.67,
+     "bias": 0.0784
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.71,
+     "powder_score": 11.25,
+     "bias": -0.71
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2474,
+     "powder_score": 8.26,
+     "bias": -0.2318
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.032,
+     "powder_score": null,
+     "bias": 0.032
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1593,
+     "powder_score": null,
+     "bias": 0.1593
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.6193,
+     "powder_score": 69.06,
+     "bias": -1.6193
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0612,
+     "powder_score": null,
+     "bias": 0.0612
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.3405,
+     "powder_score": null,
+     "bias": 0.3405
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.45,
+     "powder_score": 48.85,
+     "bias": -4.45
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.889,
+     "powder_score": -36.77,
+     "bias": -0.003
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.4203,
+     "powder_score": -152.2,
+     "bias": 0.4203
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.137,
+     "powder_score": null,
+     "bias": 0.137
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2514,
+     "powder_score": -37.79,
+     "bias": 0.1414
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.3435,
+     "powder_score": 57.06,
+     "bias": -0.3435
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1405,
+     "powder_score": -81.82,
+     "bias": -0.014
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0913,
+     "powder_score": -5.05,
+     "bias": -0.0693
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8917,
+     "powder_score": 2.01,
+     "bias": -0.8547
+    }
+   },
+   "late": false
+  },
+  "baseline-ecmwf": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7209,
+   "rmse": 1.5034,
+   "bias": -0.2423,
+   "mae_by_horizon": {
+    "24": 0.561,
+    "48": 1.1805,
+    "72": 1.7803
+   },
+   "powder_score": 26.51,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4565,
+     "powder_score": 6.43,
+     "bias": -0.2826
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.4538,
+     "powder_score": 14.91,
+     "bias": -0.4342
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.2093,
+     "powder_score": null,
+     "bias": 0.2093
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.241,
+     "powder_score": null,
+     "bias": 0.241
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0338,
+     "powder_score": 3.69,
+     "bias": -0.7973
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.003,
+     "powder_score": null,
+     "bias": 0.003
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0337,
+     "powder_score": null,
+     "bias": 0.0337
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.6693,
+     "powder_score": -0.07,
+     "bias": -2.59
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4817,
+     "powder_score": 1.14,
+     "bias": -0.4767
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.275,
+     "powder_score": -2.0,
+     "bias": -1.156
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 2.1248,
+     "powder_score": -104.31,
+     "bias": 0.4192
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0801,
+     "powder_score": null,
+     "bias": 0.0801
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.2156,
+     "powder_score": -3.92,
+     "bias": -0.1144
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0353,
+     "powder_score": 94.65,
+     "bias": 0.0353
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.3124,
+     "powder_score": null,
+     "bias": 0.3124
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": null,
+     "bias": 0.02
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0004,
+     "powder_score": null,
+     "bias": 0.0004
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6002,
+     "powder_score": 6.4,
+     "bias": -1.5805
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.193,
+     "powder_score": 35.92,
+     "bias": -2.193
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.069,
+     "powder_score": null,
+     "bias": 0.069
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.9152,
+     "powder_score": 40.56,
+     "bias": -1.9152
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0586,
+     "powder_score": null,
+     "bias": 0.0586
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0566,
+     "powder_score": null,
+     "bias": 0.0566
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.088,
+     "powder_score": 45.47,
+     "bias": -1.095
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.136,
+     "powder_score": -2936.67,
+     "bias": 0.136
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0009,
+     "powder_score": null,
+     "bias": 0.0009
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.795,
+     "powder_score": 0.62,
+     "bias": -0.795
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2595,
+     "powder_score": 3.8,
+     "bias": -0.2177
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0005,
+     "powder_score": null,
+     "bias": 0.0005
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0083,
+     "powder_score": null,
+     "bias": 0.0083
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1046,
+     "powder_score": null,
+     "bias": 0.1046
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.7883,
+     "powder_score": 65.83,
+     "bias": -1.7883
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0605,
+     "powder_score": null,
+     "bias": 0.0605
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.4685,
+     "powder_score": null,
+     "bias": 0.4685
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.251,
+     "powder_score": 51.14,
+     "bias": -4.251
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.4945,
+     "powder_score": 23.92,
+     "bias": 0.4945
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.4393,
+     "powder_score": -163.6,
+     "bias": 0.4393
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0528,
+     "powder_score": null,
+     "bias": 0.0528
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.6354,
+     "powder_score": -248.27,
+     "bias": 0.4706
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.831,
+     "powder_score": -3.88,
+     "bias": -0.831
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.125,
+     "powder_score": -61.76,
+     "bias": -0.0295
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0847,
+     "powder_score": 2.6,
+     "bias": -0.0329
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8828,
+     "powder_score": 2.99,
+     "bias": -0.8463
+    }
+   },
+   "late": false
+  },
+  "baseline-gem": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.9098,
+   "rmse": 1.9016,
+   "bias": -0.2972,
+   "mae_by_horizon": {
+    "24": 0.6116,
+    "48": 2.1687,
+    "72": 1.9487
+   },
+   "powder_score": 7.26,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4703,
+     "powder_score": 3.56,
+     "bias": -0.291
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5042,
+     "powder_score": 5.47,
+     "bias": -0.5042
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0797,
+     "powder_score": null,
+     "bias": 0.0797
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.1224,
+     "powder_score": -4.56,
+     "bias": -0.7865
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0181,
+     "powder_score": null,
+     "bias": 0.0181
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.1617,
+     "powder_score": 13.77,
+     "bias": -0.9383
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4763,
+     "powder_score": 2.01,
+     "bias": -0.4763
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.3325,
+     "powder_score": -6.6,
+     "bias": 1.2305
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.1886,
+     "powder_score": -14.29,
+     "bias": -0.1086
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0187,
+     "powder_score": null,
+     "bias": 0.0187
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.0509,
+     "powder_score": null,
+     "bias": 0.0509
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6504,
+     "powder_score": 3.47,
+     "bias": -1.6504
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.7259,
+     "powder_score": 49.57,
+     "bias": -1.7259
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.0983,
+     "powder_score": 34.88,
+     "bias": -1.3072
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.148,
+     "powder_score": -2196.0,
+     "bias": 1.148
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.6028,
+     "powder_score": 18.72,
+     "bias": -4.0742
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.2855,
+     "powder_score": -6257.0,
+     "bias": 0.2855
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2567,
+     "powder_score": 4.81,
+     "bias": -0.255
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0277,
+     "powder_score": null,
+     "bias": 0.0277
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1377,
+     "powder_score": null,
+     "bias": 0.1377
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.5683,
+     "powder_score": 50.92,
+     "bias": -1.561
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0553,
+     "powder_score": null,
+     "bias": 0.0553
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.1722,
+     "powder_score": null,
+     "bias": 0.1722
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 7.57,
+     "powder_score": 12.99,
+     "bias": -7.57
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.662,
+     "powder_score": -1.85,
+     "bias": -0.638
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.055,
+     "powder_score": 67.0,
+     "bias": 0.055
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0352,
+     "powder_score": null,
+     "bias": 0.0352
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.4289,
+     "powder_score": -135.11,
+     "bias": 0.4052
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.149,
+     "powder_score": 81.38,
+     "bias": -0.051
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1784,
+     "powder_score": -130.88,
+     "bias": 0.0239
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": 0.0,
+     "bias": -0.087
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.9597,
+     "powder_score": -5.46,
+     "bias": -0.8021
+    }
+   },
+   "late": false
+  },
+  "baseline-gfs": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7589,
+   "rmse": 1.5168,
+   "bias": -0.1553,
+   "mae_by_horizon": {
+    "24": 0.5502,
+    "48": 1.4901,
+    "72": 1.8363
+   },
+   "powder_score": 22.64,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4295,
+     "powder_score": 11.92,
+     "bias": -0.2553
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.3555,
+     "powder_score": 33.34,
+     "bias": -0.2722
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.2021,
+     "powder_score": null,
+     "bias": 0.2021
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.1633,
+     "powder_score": -8.37,
+     "bias": -0.4982
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0237,
+     "powder_score": null,
+     "bias": 0.0237
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.6667,
+     "powder_score": 0.0,
+     "bias": -1.0793
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4753,
+     "powder_score": 1.65,
+     "bias": -0.4723
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.28,
+     "powder_score": -2.4,
+     "bias": -0.114
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.5588,
+     "powder_score": -49.88,
+     "bias": 0.5304
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0819,
+     "powder_score": null,
+     "bias": 0.0819
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1166,
+     "powder_score": 82.35,
+     "bias": 0.1166
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2196,
+     "powder_score": null,
+     "bias": 0.2196
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6475,
+     "powder_score": 3.63,
+     "bias": -1.6303
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.6641,
+     "powder_score": 51.37,
+     "bias": -1.6641
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.7019,
+     "powder_score": 47.18,
+     "bias": -1.4581
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0055,
+     "powder_score": null,
+     "bias": 0.0055
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.039,
+     "powder_score": null,
+     "bias": 0.039
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.5632,
+     "powder_score": 37.07,
+     "bias": -2.0257
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0383,
+     "powder_score": -756.0,
+     "bias": 0.0383
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.731,
+     "powder_score": 8.62,
+     "bias": -0.731
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.245,
+     "powder_score": 9.15,
+     "bias": -0.2013
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.5127,
+     "powder_score": null,
+     "bias": 0.5127
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.6073,
+     "powder_score": 88.39,
+     "bias": -0.6073
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0215,
+     "powder_score": null,
+     "bias": 0.0215
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.3703,
+     "powder_score": null,
+     "bias": 0.3703
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 2.133,
+     "powder_score": 75.48,
+     "bias": -2.133
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.342,
+     "powder_score": -106.46,
+     "bias": 1.342
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.714,
+     "powder_score": -328.4,
+     "bias": 0.714
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1808,
+     "powder_score": null,
+     "bias": 0.1808
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.1889,
+     "powder_score": -3.53,
+     "bias": 0.0271
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.5535,
+     "powder_score": 30.81,
+     "bias": -0.5535
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0864,
+     "powder_score": -11.76,
+     "bias": -0.0785
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0867,
+     "powder_score": 0.25,
+     "bias": -0.0647
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8956,
+     "powder_score": 1.58,
+     "bias": -0.8496
+    }
+   },
+   "late": false
+  },
+  "baseline-icon": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.6387,
+   "rmse": 1.3887,
+   "bias": -0.026,
+   "mae_by_horizon": {
+    "24": 0.4887,
+    "48": 1.0652,
+    "72": 1.643
+   },
+   "powder_score": 34.89,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 50,
+     "coverage": 0.0554,
+     "mae": 0.6387,
+     "powder_score": 34.89,
+     "bias": -0.026
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 2,
+     "coverage": 0.0253,
+     "mae": 0.3035,
+     "powder_score": 66.28,
+     "bias": -0.1425
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 3,
+     "coverage": 0.2308,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 1,
+     "coverage": 0.0286,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 1.8645,
+     "powder_score": 37.85,
+     "bias": 1.8645
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 1,
+     "coverage": 0.0312,
+     "mae": 1.1,
+     "powder_score": 0.0,
+     "bias": -1.1
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 3,
+     "coverage": 0.1364,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 1,
+     "coverage": 0.5,
+     "mae": 1.323,
+     "powder_score": null,
+     "bias": 1.323
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 3,
+     "coverage": 0.3333,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 1,
+     "coverage": 0.0714,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 2,
+     "coverage": 0.0385,
+     "mae": 1.0275,
+     "powder_score": 2.14,
+     "bias": -0.9725
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 2,
+     "coverage": 0.5,
+     "mae": 2.8725,
+     "powder_score": 28.63,
+     "bias": 2.8725
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 1,
+     "coverage": 0.5,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 1,
+     "coverage": 0.0149,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 2,
+     "coverage": 0.0606,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 2,
+     "coverage": 0.2857,
+     "mae": 0.2065,
+     "powder_score": null,
+     "bias": 0.2065
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 1,
+     "coverage": 0.0286,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 2,
+     "coverage": 0.0312,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 1,
+     "coverage": 0.25,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.787,
+     "powder_score": 44.98,
+     "bias": -4.787
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 0.62,
+     "powder_score": -148.0,
+     "bias": 0.62
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 2,
+     "coverage": 0.0541,
+     "mae": 0.055,
+     "powder_score": -10.0,
+     "bias": 0.055
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 1,
+     "coverage": 0.1,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 3,
+     "coverage": 0.06,
+     "mae": 0.2097,
+     "powder_score": 55.07,
+     "bias": 0.1983
+    }
+   },
+   "late": false
+  },
+  "baseline-nbm": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7088,
+   "rmse": 1.2991,
+   "bias": 0.2253,
+   "mae_by_horizon": {
+    "24": 0.4521,
+    "48": 1.7454,
+    "72": 1.7123
+   },
+   "powder_score": 27.75,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 896,
+     "coverage": 0.9922,
+     "mae": 0.4179,
+     "powder_score": 14.48,
+     "bias": -0.2072
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1312,
+     "powder_score": null,
+     "bias": 0.1312
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.118,
+     "powder_score": null,
+     "bias": 0.118
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 0.9713,
+     "powder_score": 9.51,
+     "bias": -0.7037
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0449,
+     "powder_score": null,
+     "bias": 0.0449
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.6647,
+     "powder_score": 27.33,
+     "bias": -1.5887
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4486,
+     "powder_score": 6.65,
+     "bias": -0.428
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.2895,
+     "powder_score": -3.16,
+     "bias": -0.6595
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 2.131,
+     "powder_score": -104.9,
+     "bias": 1.3562
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0916,
+     "powder_score": null,
+     "bias": 0.0916
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1386,
+     "powder_score": 43.08,
+     "bias": -0.0169
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0262,
+     "powder_score": 96.03,
+     "bias": 0.0262
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.3515,
+     "powder_score": null,
+     "bias": 0.3515
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0032,
+     "powder_score": null,
+     "bias": 0.0032
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.603,
+     "powder_score": 6.24,
+     "bias": -1.5879
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.9977,
+     "powder_score": 41.63,
+     "bias": -1.9977
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.397,
+     "powder_score": 56.64,
+     "bias": -0.5346
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.324,
+     "powder_score": -548.0,
+     "bias": 0.324
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0003,
+     "powder_score": null,
+     "bias": 0.0003
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.118,
+     "powder_score": null,
+     "bias": 0.118
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 2.7037,
+     "powder_score": 52.25,
+     "bias": -0.3097
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1076,
+     "powder_score": -2158.33,
+     "bias": 0.1076
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.459,
+     "powder_score": 42.62,
+     "bias": -0.459
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2534,
+     "powder_score": 6.06,
+     "bias": -0.2256
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0393,
+     "powder_score": null,
+     "bias": 0.0393
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.5877,
+     "powder_score": null,
+     "bias": 0.5877
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.007,
+     "powder_score": null,
+     "bias": 0.007
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.033,
+     "powder_score": null,
+     "bias": 0.033
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.263,
+     "powder_score": 94.97,
+     "bias": -0.217
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.2772,
+     "powder_score": null,
+     "bias": 0.2772
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.5185,
+     "powder_score": null,
+     "bias": 0.5185
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.053,
+     "powder_score": 99.39,
+     "bias": 0.053
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.5555,
+     "powder_score": -139.31,
+     "bias": 0.9645
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.949,
+     "powder_score": -469.4,
+     "bias": 0.949
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2138,
+     "powder_score": null,
+     "bias": 0.2138
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2693,
+     "powder_score": -47.63,
+     "bias": 0.1629
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.3155,
+     "powder_score": -64.44,
+     "bias": 1.3155
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1419,
+     "powder_score": -83.65,
+     "bias": 0.0046
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.1242,
+     "powder_score": -42.8,
+     "bias": -0.0469
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.9163,
+     "powder_score": -0.69,
+     "bias": -0.7518
+    }
+   },
+   "late": false
+  },
+  "baseline-ndfd": {
+   "n_scorable": 50,
+   "n_scored": 35,
+   "coverage": 0.7,
+   "mae": 0.6203,
+   "rmse": 1.5885,
+   "bias": 0.0689,
+   "mae_by_horizon": {
+    "24": 0.5459,
+    "48": 1.4133
+   },
+   "powder_score": -2.65,
+   "n_skill": 35,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 851,
+     "coverage": 0.9424,
+     "mae": 0.3815,
+     "powder_score": 2.47,
+     "bias": -0.2367
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 0.9204,
+     "powder_score": 14.26,
+     "bias": -0.8639
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.074,
+     "powder_score": null,
+     "bias": 0.074
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 5.085,
+     "powder_score": 7.55,
+     "bias": -5.085
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.5188,
+     "powder_score": -9.49,
+     "bias": -0.3231
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 2,
+     "coverage": 0.4,
+     "mae": 2.61,
+     "powder_score": -37.37,
+     "bias": -1.19
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0488,
+     "powder_score": null,
+     "bias": 0.0488
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1586,
+     "powder_score": 23.85,
+     "bias": -0.09
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2364,
+     "powder_score": null,
+     "bias": 0.2364
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.529,
+     "powder_score": 10.56,
+     "bias": -1.4867
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 8,
+     "coverage": 0.8889,
+     "mae": 2.8962,
+     "powder_score": 9.14,
+     "bias": -2.8962
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": null,
+     "bias": 0.04
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 5,
+     "coverage": 0.5556,
+     "mae": 1.288,
+     "powder_score": 66.11,
+     "bias": -0.552
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.024,
+     "powder_score": null,
+     "bias": 0.024
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 2,
+     "coverage": 0.5,
+     "mae": 2.86,
+     "powder_score": 28.94,
+     "bias": 2.63
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1373,
+     "powder_score": -2796.67,
+     "bias": 0.1373
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.41,
+     "powder_score": 48.75,
+     "bias": -0.41
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.373,
+     "powder_score": -38.31,
+     "bias": -0.1421
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.2275,
+     "powder_score": null,
+     "bias": 0.2275
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.2,
+     "powder_score": null,
+     "bias": 0.2
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 1,
+     "coverage": 0.3333,
+     "mae": 0.59,
+     "powder_score": 87.71,
+     "bias": -0.59
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.2275,
+     "powder_score": null,
+     "bias": 0.2275
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 1,
+     "coverage": 0.5,
+     "mae": 1.3,
+     "powder_score": 0.0,
+     "bias": -1.3
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 0,
+     "coverage": 0.0,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2773,
+     "powder_score": -52.0,
+     "bias": 0.0605
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.195,
+     "powder_score": 75.63,
+     "bias": 0.035
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 18,
+     "coverage": 0.8182,
+     "mae": 0.0778,
+     "powder_score": 0.0,
+     "bias": -0.0556
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.4417,
+     "powder_score": -408.0,
+     "bias": 0.3157
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.911,
+     "powder_score": -0.11,
+     "bias": -0.6578
+    }
+   },
+   "late": false
+  },
+  "baseline-openmeteo": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.8966,
+   "rmse": 1.5949,
+   "bias": 0.022,
+   "mae_by_horizon": {
+    "24": 0.5288,
+    "48": 2.2845,
+    "72": 2.5617
+   },
+   "powder_score": 8.61,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4917,
+     "powder_score": -0.87,
+     "bias": -0.2366
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.4783,
+     "powder_score": 10.31,
+     "bias": -0.4783
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.15,
+     "powder_score": null,
+     "bias": 0.15
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.194,
+     "powder_score": -11.23,
+     "bias": -0.5686
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0254,
+     "powder_score": null,
+     "bias": 0.0254
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.8397,
+     "powder_score": 22.55,
+     "bias": -0.635
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4841,
+     "powder_score": 0.0,
+     "bias": -0.4841
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.589,
+     "powder_score": -27.12,
+     "bias": 1.589
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 2.1666,
+     "powder_score": -108.33,
+     "bias": 1.1206
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1234,
+     "powder_score": null,
+     "bias": 0.1234
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0093,
+     "powder_score": 98.59,
+     "bias": 0.0093
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.3681,
+     "powder_score": null,
+     "bias": 0.3681
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6977,
+     "powder_score": 0.7,
+     "bias": -1.6818
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.2761,
+     "powder_score": 33.49,
+     "bias": -2.2761
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.22,
+     "powder_score": null,
+     "bias": 0.22
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.0058,
+     "powder_score": 37.75,
+     "bias": -1.6707
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.1465,
+     "powder_score": -193.0,
+     "bias": 0.0465
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0608,
+     "powder_score": null,
+     "bias": 0.0608
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.3025,
+     "powder_score": 24.02,
+     "bias": -3.457
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0271,
+     "powder_score": -506.33,
+     "bias": 0.0271
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.69,
+     "powder_score": 13.75,
+     "bias": -0.69
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.1382,
+     "powder_score": 48.78,
+     "bias": -0.0847
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0367,
+     "powder_score": null,
+     "bias": 0.0367
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.6339,
+     "powder_score": null,
+     "bias": 0.6339
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 4.1423,
+     "powder_score": 20.85,
+     "bias": -4.1423
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.007,
+     "powder_score": null,
+     "bias": 0.007
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.4615,
+     "powder_score": null,
+     "bias": 0.4615
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 1.81,
+     "powder_score": 79.2,
+     "bias": -1.81
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.656,
+     "powder_score": -154.77,
+     "bias": 1.155
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.6287,
+     "powder_score": -277.2,
+     "bias": 0.6287
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2159,
+     "powder_score": null,
+     "bias": 0.2159
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.5076,
+     "powder_score": -178.27,
+     "bias": 0.4822
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.4765,
+     "powder_score": -84.56,
+     "bias": 0.6105
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1458,
+     "powder_score": -88.71,
+     "bias": -0.0087
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.3973,
+     "powder_score": -356.95,
+     "bias": 0.2234
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.9253,
+     "powder_score": -1.68,
+     "bias": -0.8387
+    }
+   },
+   "late": false
+  },
+  "baseline-persistence": {
+   "n_scorable": 50,
+   "n_scored": 45,
+   "coverage": 0.9,
+   "mae": 1.201,
+   "rmse": 2.2347,
+   "bias": -0.2686,
+   "mae_by_horizon": {
+    "24": 0.9489,
+    "48": 2.6219,
+    "72": 1.9423
+   },
+   "powder_score": -11.32,
+   "n_skill": 45,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 803,
+     "coverage": 0.8893,
+     "mae": 0.5641,
+     "powder_score": -15.67,
+     "bias": -0.3101
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5333,
+     "powder_score": 0.0,
+     "bias": -0.5333
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 7,
+     "coverage": 0.7778,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 68,
+     "coverage": 0.8608,
+     "mae": 1.1,
+     "powder_score": 2.35,
+     "bias": -1.0471
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 12,
+     "coverage": 0.9231,
+     "mae": 0.6833,
+     "powder_score": null,
+     "bias": 0.6833
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 34,
+     "coverage": 0.9714,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.1667,
+     "powder_score": 40.91,
+     "bias": -1.8333
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 31,
+     "coverage": 0.9688,
+     "mae": 0.5032,
+     "powder_score": 0.0,
+     "bias": -0.5032
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 18,
+     "coverage": 0.8182,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.35,
+     "powder_score": 72.0,
+     "bias": -0.15
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.84,
+     "powder_score": 19.23,
+     "bias": -0.84
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 59,
+     "coverage": 0.8806,
+     "mae": 0.0085,
+     "powder_score": null,
+     "bias": 0.0085
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1575,
+     "powder_score": 76.16,
+     "bias": 0.1575
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 2.1786,
+     "powder_score": null,
+     "bias": 2.1786
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.4,
+     "powder_score": null,
+     "bias": 0.4
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 32,
+     "coverage": 0.9697,
+     "mae": 0.1406,
+     "powder_score": null,
+     "bias": 0.1406
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 45,
+     "coverage": 0.8654,
+     "mae": 1.7267,
+     "powder_score": 2.26,
+     "bias": -1.7222
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 7,
+     "coverage": 0.875,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 7,
+     "coverage": 0.7778,
+     "mae": 2.4857,
+     "powder_score": 31.76,
+     "bias": -2.0571
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 19,
+     "coverage": 0.9048,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": null,
+     "bias": 0.1
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 6,
+     "coverage": 0.6667,
+     "mae": 3.6,
+     "powder_score": 1.82,
+     "bias": -3.6
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.45,
+     "powder_score": -800.0,
+     "bias": 0.35
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 25,
+     "coverage": 0.9615,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.24,
+     "powder_score": null,
+     "bias": 0.24
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 5.7,
+     "powder_score": -0.66,
+     "bias": -5.7
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.75,
+     "powder_score": null,
+     "bias": 1.75
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 61,
+     "coverage": 0.9104,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 4,
+     "coverage": 0.5714,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.6,
+     "powder_score": 25.0,
+     "bias": -0.6
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 27,
+     "coverage": 0.8182,
+     "mae": 0.363,
+     "powder_score": -71.93,
+     "bias": -0.0296
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 2,
+     "coverage": 0.5,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1333,
+     "powder_score": null,
+     "bias": 0.1333
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 5,
+     "coverage": 0.7143,
+     "mae": 0.4,
+     "powder_score": null,
+     "bias": 0.4
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 32,
+     "coverage": 0.9143,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 2,
+     "coverage": 0.6667,
+     "mae": 5.15,
+     "powder_score": 2.83,
+     "bias": -5.15
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 51,
+     "coverage": 0.7969,
+     "mae": 0.1275,
+     "powder_score": null,
+     "bias": 0.1275
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 3,
+     "coverage": 0.75,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.5,
+     "powder_score": null,
+     "bias": 0.5
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 8.7,
+     "powder_score": 0.0,
+     "bias": -8.7
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.65,
+     "powder_score": 0.0,
+     "bias": -0.65
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 1,
+     "coverage": 0.3333,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 35,
+     "coverage": 0.9459,
+     "mae": 0.1743,
+     "powder_score": -6.09,
+     "bias": -0.1
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.85,
+     "powder_score": -6.25,
+     "bias": -0.85
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.6182,
+     "powder_score": -700.0,
+     "bias": 0.6182
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 1.46,
+     "powder_score": -1116.67,
+     "bias": 1.46
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 21,
+     "coverage": 0.913,
+     "mae": 0.0952,
+     "powder_score": 0.0,
+     "bias": -0.0952
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 40,
+     "coverage": 0.8,
+     "mae": 0.9,
+     "powder_score": 1.91,
+     "bias": -0.9
+    }
+   },
+   "late": false
+  },
+  "baseline-ukmo": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.727,
+   "rmse": 1.4744,
+   "bias": -0.085,
+   "mae_by_horizon": {
+    "24": 0.5864,
+    "48": 0.9887,
+    "72": 1.992
+   },
+   "powder_score": 25.89,
+   "n_skill": 50,
+   "pinball": null,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": null,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4655,
+     "powder_score": 4.49,
+     "bias": -0.3016
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.4692,
+     "powder_score": 12.03,
+     "bias": -0.4692
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0021,
+     "powder_score": 6.65,
+     "bias": -0.7661
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.6377,
+     "powder_score": 28.06,
+     "bias": -0.3597
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4556,
+     "powder_score": 5.2,
+     "bias": -0.4556
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.608,
+     "powder_score": -28.64,
+     "bias": -0.451
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.928,
+     "powder_score": 10.77,
+     "bias": -0.7356
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0513,
+     "powder_score": null,
+     "bias": 0.0513
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1102,
+     "powder_score": 83.31,
+     "bias": 0.1102
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2591,
+     "powder_score": null,
+     "bias": 0.2591
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.7109,
+     "powder_score": -0.07,
+     "bias": -1.7098
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.353,
+     "powder_score": 31.24,
+     "bias": -2.353
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.5176,
+     "powder_score": 21.87,
+     "bias": -2.3478
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.037,
+     "powder_score": 26.0,
+     "bias": -0.037
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0204,
+     "powder_score": null,
+     "bias": 0.0204
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.2895,
+     "powder_score": 24.25,
+     "bias": -1.169
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.2983,
+     "powder_score": -6562.0,
+     "bias": 0.2983
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.785,
+     "powder_score": 1.88,
+     "bias": -0.785
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2584,
+     "powder_score": 4.18,
+     "bias": -0.2567
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.294,
+     "powder_score": null,
+     "bias": 0.294
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0797,
+     "powder_score": null,
+     "bias": 0.0797
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.454,
+     "powder_score": 34.0,
+     "bias": -3.454
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.062,
+     "powder_score": null,
+     "bias": 0.062
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.3105,
+     "powder_score": null,
+     "bias": 0.3105
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.649,
+     "powder_score": 46.56,
+     "bias": -4.649
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.825,
+     "powder_score": -26.92,
+     "bias": -0.473
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1193,
+     "powder_score": 28.4,
+     "bias": 0.1193
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.2234,
+     "powder_score": null,
+     "bias": 0.2234
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2565,
+     "powder_score": -40.61,
+     "bias": 0.0733
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.85,
+     "powder_score": -6.25,
+     "bias": -0.85
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.3393,
+     "powder_score": -339.06,
+     "bias": 0.1847
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.1768,
+     "powder_score": -103.35,
+     "bias": 0.0125
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.885,
+     "powder_score": 2.75,
+     "bias": -0.885
+    }
+   },
+   "late": false
+  },
+  "baseline-zeros": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7354,
+   "rmse": 2.0574,
+   "bias": -0.7354,
+   "mae_by_horizon": {
+    "24": 0.5245,
+    "48": 1.6928,
+    "72": 1.3123
+   },
+   "powder_score": 25.04,
+   "n_skill": 50,
+   "pinball": 0.3677,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.05,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4778,
+     "powder_score": 2.02,
+     "bias": -0.4778
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5333,
+     "powder_score": 0.0,
+     "bias": -0.5333
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.081,
+     "powder_score": -0.71,
+     "bias": -1.081
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.6667,
+     "powder_score": 0.0,
+     "bias": -3.6667
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4875,
+     "powder_score": 0.0,
+     "bias": -0.4875
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.25,
+     "powder_score": 0.0,
+     "bias": -1.25
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.04,
+     "powder_score": 0.0,
+     "bias": -1.04
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.7231,
+     "powder_score": -0.79,
+     "bias": -1.7231
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.4222,
+     "powder_score": 0.0,
+     "bias": -3.4222
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.6222,
+     "powder_score": -12.41,
+     "bias": -3.6222
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 5.7,
+     "powder_score": -0.66,
+     "bias": -5.7
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2576,
+     "powder_score": 4.49,
+     "bias": -0.2576
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 5.3,
+     "powder_score": -1.27,
+     "bias": -5.3
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 8.7,
+     "powder_score": 0.0,
+     "bias": -8.7
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.65,
+     "powder_score": 0.0,
+     "bias": -0.65
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.1703,
+     "powder_score": 6.67,
+     "bias": -0.1703
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.85,
+     "powder_score": -6.25,
+     "bias": -0.85
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0864,
+     "powder_score": -11.76,
+     "bias": -0.0864
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": 0.0,
+     "bias": -0.087
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.896,
+     "powder_score": 1.54,
+     "bias": -0.896
+    }
+   },
+   "late": false
+  },
+  "deep-powder": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.8382,
+   "rmse": 1.6783,
+   "bias": 0.2662,
+   "mae_by_horizon": {
+    "24": 0.5003,
+    "48": 1.8671,
+    "72": 2.9423
+   },
+   "powder_score": 14.56,
+   "n_skill": 50,
+   "pinball": 0.3065,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0204,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4054,
+     "powder_score": 16.89,
+     "bias": -0.2894
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5133,
+     "powder_score": 3.75,
+     "bias": -0.5133
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1333,
+     "powder_score": null,
+     "bias": 0.1333
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 0.7939,
+     "powder_score": 26.04,
+     "bias": -0.6759
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.9,
+     "powder_score": 20.91,
+     "bias": -1.82
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4753,
+     "powder_score": 1.52,
+     "bias": -0.4753
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.375,
+     "powder_score": -10.0,
+     "bias": -1.115
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.514,
+     "powder_score": -45.58,
+     "bias": 0.354
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0213,
+     "powder_score": null,
+     "bias": 0.0213
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": 96.97,
+     "bias": 0.02
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.0693,
+     "powder_score": null,
+     "bias": 0.0693
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.5706,
+     "powder_score": 8.13,
+     "bias": -1.5144
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.99,
+     "powder_score": 12.63,
+     "bias": -2.99
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.0878,
+     "powder_score": 35.21,
+     "bias": -2.0878
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": 20.0,
+     "bias": -0.04
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 2.9425,
+     "powder_score": 48.04,
+     "bias": -1.1125
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0001,
+     "powder_score": 96.67,
+     "bias": 0.0001
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2564,
+     "powder_score": 4.94,
+     "bias": -0.2564
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0243,
+     "powder_score": null,
+     "bias": 0.0243
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.4567,
+     "powder_score": 72.17,
+     "bias": -1.4567
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.3025,
+     "powder_score": null,
+     "bias": 0.3025
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 3.59,
+     "powder_score": 58.74,
+     "bias": 3.59
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 3.075,
+     "powder_score": -373.08,
+     "bias": 1.955
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.47,
+     "powder_score": -182.0,
+     "bias": 0.47
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1217,
+     "powder_score": null,
+     "bias": 0.1217
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.1659,
+     "powder_score": 9.04,
+     "bias": -0.1643
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.395,
+     "powder_score": -74.38,
+     "bias": 1.395
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0864,
+     "powder_score": -11.76,
+     "bias": -0.0864
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": 0.0,
+     "bias": -0.0861
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.9464,
+     "powder_score": -4.0,
+     "bias": -0.8212
+    }
+   },
+   "late": false,
+   "outage_pr": 1942
+  },
+  "house-analog": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.8102,
+   "rmse": 1.6202,
+   "bias": -0.045,
+   "mae_by_horizon": {
+    "24": 0.576,
+    "48": 1.4471,
+    "72": 2.4457
+   },
+   "powder_score": 17.42,
+   "n_skill": 50,
+   "pinball": 0.3571,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0495,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4185,
+     "powder_score": 14.24,
+     "bias": -0.3282
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5333,
+     "powder_score": 0.0,
+     "bias": -0.5333
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0333,
+     "powder_score": null,
+     "bias": 0.0333
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0172,
+     "powder_score": 5.24,
+     "bias": -0.9868
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.8767,
+     "powder_score": 21.55,
+     "bias": -1.3233
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4875,
+     "powder_score": 0.0,
+     "bias": -0.4875
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.5,
+     "powder_score": -20.0,
+     "bias": -0.5
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.26,
+     "powder_score": -21.15,
+     "bias": -0.06
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0254,
+     "powder_score": null,
+     "bias": 0.0254
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": 100.0,
+     "bias": 0.0
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2571,
+     "powder_score": null,
+     "bias": 0.2571
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.7231,
+     "powder_score": -0.79,
+     "bias": -1.7231
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.3233,
+     "powder_score": 32.11,
+     "bias": -2.3233
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.8022,
+     "powder_score": 44.07,
+     "bias": -1.5533
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.05,
+     "powder_score": 0.0,
+     "bias": -0.05
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.2575,
+     "powder_score": 24.81,
+     "bias": 0.0725
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0343,
+     "powder_score": -666.67,
+     "bias": 0.0343
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": 0.0,
+     "bias": -0.8
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2576,
+     "powder_score": 4.49,
+     "bias": -0.2576
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0857,
+     "powder_score": null,
+     "bias": 0.0857
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.6367,
+     "powder_score": 68.73,
+     "bias": -1.6367
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.325,
+     "powder_score": null,
+     "bias": 0.325
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.37,
+     "powder_score": 49.77,
+     "bias": -4.37
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.8,
+     "powder_score": -23.08,
+     "bias": -0.3
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.2333,
+     "powder_score": -40.0,
+     "bias": 0.2333
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1583,
+     "powder_score": null,
+     "bias": 0.1583
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2141,
+     "powder_score": -17.33,
+     "bias": 0.0086
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.6,
+     "powder_score": 25.0,
+     "bias": -0.6
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0864,
+     "powder_score": -11.76,
+     "bias": -0.0864
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.087,
+     "powder_score": 0.0,
+     "bias": -0.087
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8988,
+     "powder_score": 1.23,
+     "bias": -0.8692
+    }
+   },
+   "late": false
+  },
+  "house-blend": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.8706,
+   "rmse": 1.6431,
+   "bias": 0.1118,
+   "mae_by_horizon": {
+    "24": 0.5955,
+    "48": 1.8199,
+    "72": 2.3223
+   },
+   "powder_score": 11.26,
+   "n_skill": 50,
+   "pinball": 0.4319,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0495,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4331,
+     "powder_score": 11.24,
+     "bias": -0.2513
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.41,
+     "powder_score": 23.13,
+     "bias": -0.4
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.1444,
+     "powder_score": null,
+     "bias": 0.1444
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": null,
+     "bias": 0.04
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0303,
+     "powder_score": 4.02,
+     "bias": -0.7376
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0031,
+     "powder_score": null,
+     "bias": 0.0031
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0317,
+     "powder_score": null,
+     "bias": 0.0317
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.8767,
+     "powder_score": 21.55,
+     "bias": -1.3233
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4688,
+     "powder_score": 3.04,
+     "bias": -0.4437
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.485,
+     "powder_score": -18.8,
+     "bias": 0.175
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.166,
+     "powder_score": -12.12,
+     "bias": -0.118
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0439,
+     "powder_score": null,
+     "bias": 0.0439
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1786,
+     "powder_score": 9.23,
+     "bias": -0.1443
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0578,
+     "powder_score": 91.25,
+     "bias": 0.0578
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.3414,
+     "powder_score": null,
+     "bias": 0.3414
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6296,
+     "powder_score": 4.68,
+     "bias": -1.6162
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.3111,
+     "powder_score": 32.47,
+     "bias": -2.3111
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0033,
+     "powder_score": null,
+     "bias": 0.0033
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": null,
+     "bias": 0.04
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.6267,
+     "powder_score": 49.52,
+     "bias": -1.3778
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.145,
+     "powder_score": -190.0,
+     "bias": 0.125
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.01,
+     "powder_score": null,
+     "bias": 0.01
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.034,
+     "powder_score": null,
+     "bias": 0.034
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.2575,
+     "powder_score": 24.81,
+     "bias": 0.0725
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1296,
+     "powder_score": -2750.0,
+     "bias": 0.1296
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.67,
+     "powder_score": 16.25,
+     "bias": -0.67
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2248,
+     "powder_score": 16.63,
+     "bias": -0.2
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": null,
+     "bias": 0.04
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0667,
+     "powder_score": null,
+     "bias": 0.0667
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.3371,
+     "powder_score": null,
+     "bias": 0.3371
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0026,
+     "powder_score": null,
+     "bias": 0.0026
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.03,
+     "powder_score": null,
+     "bias": 0.03
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.6367,
+     "powder_score": 68.73,
+     "bias": -1.6367
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.1525,
+     "powder_score": null,
+     "bias": 0.1525
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.1575,
+     "powder_score": null,
+     "bias": 0.1575
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.37,
+     "powder_score": 49.77,
+     "bias": -4.37
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.98,
+     "powder_score": -50.77,
+     "bias": 0.18
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.3233,
+     "powder_score": -94.0,
+     "bias": 0.3233
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1417,
+     "powder_score": null,
+     "bias": 0.1417
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.2908,
+     "powder_score": -59.41,
+     "bias": 0.2632
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.345,
+     "powder_score": 56.88,
+     "bias": 0.125
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1809,
+     "powder_score": -134.12,
+     "bias": 0.0282
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.1809,
+     "powder_score": -108.0,
+     "bias": 0.0278
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8988,
+     "powder_score": 1.23,
+     "bias": -0.8092
+    }
+   },
+   "late": false
+  },
+  "house-gbm": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7934,
+   "rmse": 1.5379,
+   "bias": 0.0338,
+   "mae_by_horizon": {
+    "24": 0.589,
+    "48": 1.4628,
+    "72": 1.9557
+   },
+   "powder_score": 19.13,
+   "n_skill": 50,
+   "pinball": 0.3376,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0495,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4309,
+     "powder_score": 11.66,
+     "bias": -0.2967
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.47,
+     "powder_score": 11.87,
+     "bias": -0.4567
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0389,
+     "powder_score": null,
+     "bias": 0.0389
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.01,
+     "powder_score": null,
+     "bias": 0.01
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 1.0046,
+     "powder_score": 6.42,
+     "bias": -0.858
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0029,
+     "powder_score": null,
+     "bias": 0.0029
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.8767,
+     "powder_score": 21.55,
+     "bias": -1.3233
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4731,
+     "powder_score": 2.39,
+     "bias": -0.4725
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.67,
+     "powder_score": -33.6,
+     "bias": -0.41
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.282,
+     "powder_score": -23.27,
+     "bias": -0.19
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0415,
+     "powder_score": null,
+     "bias": 0.0415
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1814,
+     "powder_score": 2.31,
+     "bias": -0.1814
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.04,
+     "powder_score": 93.94,
+     "bias": 0.04
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2221,
+     "powder_score": null,
+     "bias": 0.2221
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.7165,
+     "powder_score": -0.4,
+     "bias": -1.7154
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.3233,
+     "powder_score": 32.11,
+     "bias": -2.3233
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 1.7867,
+     "powder_score": 44.55,
+     "bias": -1.5378
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.14,
+     "powder_score": -180.0,
+     "bias": 0.14
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.026,
+     "powder_score": null,
+     "bias": 0.026
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 4.2575,
+     "powder_score": 24.81,
+     "bias": 0.0725
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.1306,
+     "powder_score": -2803.33,
+     "bias": 0.1306
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.71,
+     "powder_score": 11.25,
+     "bias": -0.71
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2579,
+     "powder_score": 4.38,
+     "bias": -0.2567
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.1567,
+     "powder_score": null,
+     "bias": 0.1567
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.2329,
+     "powder_score": null,
+     "bias": 0.2329
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.6367,
+     "powder_score": 68.73,
+     "bias": -1.6367
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.065,
+     "powder_score": null,
+     "bias": 0.065
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.3075,
+     "powder_score": null,
+     "bias": 0.3075
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 4.37,
+     "powder_score": 49.77,
+     "bias": -4.37
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.965,
+     "powder_score": -48.46,
+     "bias": -0.195
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.3833,
+     "powder_score": -130.0,
+     "bias": 0.3833
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.1258,
+     "powder_score": null,
+     "bias": 0.1258
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.3051,
+     "powder_score": -67.26,
+     "bias": 0.1024
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.565,
+     "powder_score": 29.37,
+     "bias": -0.565
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.1832,
+     "powder_score": -137.06,
+     "bias": 0.0286
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0948,
+     "powder_score": -9.0,
+     "bias": -0.0774
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8982,
+     "powder_score": 1.3,
+     "bias": -0.869
+    }
+   },
+   "late": false
+  },
+  "open-powder-ensemble": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.8182,
+   "rmse": 1.5882,
+   "bias": 0.1486,
+   "mae_by_horizon": {
+    "24": 0.4503,
+    "48": 2.0314,
+    "72": 2.8923
+   },
+   "powder_score": 16.6,
+   "n_skill": 50,
+   "pinball": 0.2591,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0233,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.4401,
+     "powder_score": 9.76,
+     "bias": -0.3105
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.5267,
+     "powder_score": 1.25,
+     "bias": -0.5267
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0578,
+     "powder_score": null,
+     "bias": 0.0578
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 0.9222,
+     "powder_score": 14.09,
+     "bias": -0.6989
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.2133,
+     "powder_score": 12.36,
+     "bias": -2.3333
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.4784,
+     "powder_score": 1.52,
+     "bias": -0.4784
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.465,
+     "powder_score": -17.2,
+     "bias": -0.795
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.994,
+     "powder_score": -91.73,
+     "bias": 0.942
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0548,
+     "powder_score": null,
+     "bias": 0.0548
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1857,
+     "powder_score": 0.0,
+     "bias": -0.1857
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0344,
+     "powder_score": 94.78,
+     "bias": 0.0344
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.1714,
+     "powder_score": null,
+     "bias": 0.1714
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.6337,
+     "powder_score": 4.44,
+     "bias": -1.5967
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 3.15,
+     "powder_score": 7.95,
+     "bias": -3.15
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.7444,
+     "powder_score": 14.83,
+     "bias": -2.7444
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": 60.0,
+     "bias": 0.02
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.038,
+     "powder_score": null,
+     "bias": 0.038
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.575,
+     "powder_score": 36.87,
+     "bias": -1.87
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0003,
+     "powder_score": 93.33,
+     "bias": 0.0003
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.39,
+     "powder_score": 51.25,
+     "bias": -0.39
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2479,
+     "powder_score": 8.09,
+     "bias": -0.2394
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.26,
+     "powder_score": null,
+     "bias": 0.26
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 1.5433,
+     "powder_score": 70.51,
+     "bias": -1.5433
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.075,
+     "powder_score": null,
+     "bias": 0.075
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.1725,
+     "powder_score": null,
+     "bias": 0.1725
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 2.05,
+     "powder_score": 76.44,
+     "bias": 2.05
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 2.335,
+     "powder_score": -259.23,
+     "bias": 1.385
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.32,
+     "powder_score": -92.0,
+     "bias": 0.32
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0842,
+     "powder_score": null,
+     "bias": 0.0842
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.1743,
+     "powder_score": 4.44,
+     "bias": -0.143
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.475,
+     "powder_score": -84.38,
+     "bias": 1.475
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0841,
+     "powder_score": -8.82,
+     "bias": -0.0823
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.1,
+     "powder_score": 16.67,
+     "bias": -0.1
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.0857,
+     "powder_score": 1.5,
+     "bias": -0.0804
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.954,
+     "powder_score": -4.84,
+     "bias": -0.8024
+    }
+   },
+   "late": false,
+   "outage_pr": 1940
+  },
+  "open-powder-ml": {
+   "n_scorable": 50,
+   "n_scored": 50,
+   "coverage": 1.0,
+   "mae": 0.7674,
+   "rmse": 1.4946,
+   "bias": 0.161,
+   "mae_by_horizon": {
+    "24": 0.4123,
+    "48": 1.9128,
+    "72": 2.829
+   },
+   "powder_score": 21.78,
+   "n_skill": 50,
+   "pinball": 0.2671,
+   "n_pinball": 50,
+   "swe_accuracy": null,
+   "swe_mae": null,
+   "density_accuracy": null,
+   "density_mae": null,
+   "brier6": 0.0185,
+   "n_brier6": 40,
+   "tracks": {
+    "full": {
+     "n_scorable": 903,
+     "n_scored": 903,
+     "coverage": 1.0,
+     "mae": 0.3978,
+     "powder_score": 18.42,
+     "bias": -0.2408
+    },
+    "region:AK": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.535,
+     "powder_score": -0.31,
+     "bias": -0.5117
+    },
+    "region:AZ": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.15,
+     "powder_score": null,
+     "bias": 0.15
+    },
+    "region:Absarokas, WY": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": null,
+     "bias": 0.02
+    },
+    "region:Adirondacks / Catskills, NY": {
+     "n_scorable": 79,
+     "n_scored": 79,
+     "coverage": 1.0,
+     "mae": 0.828,
+     "powder_score": 22.87,
+     "bias": -0.669
+    },
+    "region:Allegheny Highlands, WV": {
+     "n_scorable": 13,
+     "n_scored": 13,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Arrowhead, MN": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0009,
+     "powder_score": null,
+     "bias": 0.0009
+    },
+    "region:Beartooths, MT": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 3.1833,
+     "powder_score": 13.18,
+     "bias": -1.7833
+    },
+    "region:Berkshires, MA": {
+     "n_scorable": 32,
+     "n_scored": 32,
+     "coverage": 1.0,
+     "mae": 0.3584,
+     "powder_score": 26.96,
+     "bias": -0.3116
+    },
+    "region:Blue Ridge, VA": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Bridgers, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.355,
+     "powder_score": -8.4,
+     "bias": -0.925
+    },
+    "region:CA": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 1.316,
+     "powder_score": -26.54,
+     "bias": 0.34
+    },
+    "region:CO": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0827,
+     "powder_score": null,
+     "bias": 0.0827
+    },
+    "region:CT": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.1743,
+     "powder_score": 9.23,
+     "bias": -0.1457
+    },
+    "region:Cariboo, BC": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 0.0389,
+     "powder_score": 94.11,
+     "bias": 0.0389
+    },
+    "region:Cascades, OR": {
+     "n_scorable": 0,
+     "n_scored": 0,
+     "coverage": null,
+     "mae": null,
+     "powder_score": null,
+     "bias": null
+    },
+    "region:Central CO": {
+     "n_scorable": 14,
+     "n_scored": 14,
+     "coverage": 1.0,
+     "mae": 0.2793,
+     "powder_score": null,
+     "bias": 0.2793
+    },
+    "region:Chugach, AK": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.02,
+     "powder_score": null,
+     "bias": 0.02
+    },
+    "region:Front Range, CO": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.0009,
+     "powder_score": null,
+     "bias": 0.0009
+    },
+    "region:GA": {
+     "n_scorable": 6,
+     "n_scored": 6,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Green Mountains, VT": {
+     "n_scorable": 52,
+     "n_scored": 52,
+     "coverage": 1.0,
+     "mae": 1.2442,
+     "powder_score": 27.22,
+     "bias": -1.0827
+    },
+    "region:IA": {
+     "n_scorable": 8,
+     "n_scored": 8,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:ID": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.6356,
+     "powder_score": 22.99,
+     "bias": -2.6333
+    },
+    "region:IL": {
+     "n_scorable": 21,
+     "n_scored": 21,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:IN": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MD": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:MT": {
+     "n_scorable": 9,
+     "n_scored": 9,
+     "coverage": 1.0,
+     "mae": 2.7422,
+     "powder_score": 14.9,
+     "bias": -2.6667
+    },
+    "region:Madison Range, MT": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.125,
+     "powder_score": -150.0,
+     "bias": 0.055
+    },
+    "region:NJ": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:NM": {
+     "n_scorable": 26,
+     "n_scored": 26,
+     "coverage": 1.0,
+     "mae": 0.0012,
+     "powder_score": null,
+     "bias": 0.0012
+    },
+    "region:NV": {
+     "n_scorable": 5,
+     "n_scored": 5,
+     "coverage": 1.0,
+     "mae": 0.108,
+     "powder_score": null,
+     "bias": 0.108
+    },
+    "region:NW Montana": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 3.6775,
+     "powder_score": 35.06,
+     "bias": -1.8175
+    },
+    "region:Northern CO": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Northwoods, WI": {
+     "n_scorable": 67,
+     "n_scored": 67,
+     "coverage": 1.0,
+     "mae": 0.0085,
+     "powder_score": -86.67,
+     "bias": 0.0085
+    },
+    "region:OH": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:OR": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.08,
+     "powder_score": 90.0,
+     "bias": -0.08
+    },
+    "region:Poconos / Laurel Highlands, PA": {
+     "n_scorable": 33,
+     "n_scored": 33,
+     "coverage": 1.0,
+     "mae": 0.2564,
+     "powder_score": 4.94,
+     "bias": -0.2545
+    },
+    "region:RI": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SC": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:SD": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:San Juans, CO": {
+     "n_scorable": 7,
+     "n_scored": 7,
+     "coverage": 1.0,
+     "mae": 0.3414,
+     "powder_score": null,
+     "bias": 0.3414
+    },
+    "region:Sangre de Cristos, NM": {
+     "n_scorable": 35,
+     "n_scored": 35,
+     "coverage": 1.0,
+     "mae": 0.0054,
+     "powder_score": null,
+     "bias": 0.0054
+    },
+    "region:Sawtooths, ID": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Selkirks, ID": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 2.5367,
+     "powder_score": 51.53,
+     "bias": -2.5367
+    },
+    "region:Southern Appalachians": {
+     "n_scorable": 64,
+     "n_scored": 64,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Southern CO": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.19,
+     "powder_score": null,
+     "bias": 0.19
+    },
+    "region:Southern Utah": {
+     "n_scorable": 4,
+     "n_scored": 4,
+     "coverage": 1.0,
+     "mae": 0.215,
+     "powder_score": null,
+     "bias": 0.215
+    },
+    "region:Summit County, CO": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.0,
+     "powder_score": null,
+     "bias": 0.0
+    },
+    "region:Tahoe, CA": {
+     "n_scorable": 1,
+     "n_scored": 1,
+     "coverage": 1.0,
+     "mae": 1.0,
+     "powder_score": 88.51,
+     "bias": 1.0
+    },
+    "region:Tahoe, NV": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 1.3,
+     "powder_score": -100.0,
+     "bias": 0.32
+    },
+    "region:Tetons, WY": {
+     "n_scorable": 3,
+     "n_scored": 3,
+     "coverage": 1.0,
+     "mae": 0.2933,
+     "powder_score": -76.0,
+     "bias": 0.2933
+    },
+    "region:UT": {
+     "n_scorable": 12,
+     "n_scored": 12,
+     "coverage": 1.0,
+     "mae": 0.0883,
+     "powder_score": null,
+     "bias": 0.0883
+    },
+    "region:Upper Michigan": {
+     "n_scorable": 37,
+     "n_scored": 37,
+     "coverage": 1.0,
+     "mae": 0.173,
+     "powder_score": 5.19,
+     "bias": -0.1351
+    },
+    "region:WA": {
+     "n_scorable": 2,
+     "n_scored": 2,
+     "coverage": 1.0,
+     "mae": 0.445,
+     "powder_score": 44.38,
+     "bias": 0.265
+    },
+    "region:WY": {
+     "n_scorable": 22,
+     "n_scored": 22,
+     "coverage": 1.0,
+     "mae": 0.0914,
+     "powder_score": -18.24,
+     "bias": -0.0559
+    },
+    "region:Wasatch, UT": {
+     "n_scorable": 10,
+     "n_scored": 10,
+     "coverage": 1.0,
+     "mae": 0.099,
+     "powder_score": 17.5,
+     "bias": -0.099
+    },
+    "region:Western Maine": {
+     "n_scorable": 23,
+     "n_scored": 23,
+     "coverage": 1.0,
+     "mae": 0.2352,
+     "powder_score": -170.5,
+     "bias": 0.09
+    },
+    "region:White Mountains, NH": {
+     "n_scorable": 50,
+     "n_scored": 50,
+     "coverage": 1.0,
+     "mae": 0.8318,
+     "powder_score": 8.59,
+     "bias": -0.3662
+    }
+   },
+   "late": false,
+   "outage_pr": 1946
+  }
+ }
+}

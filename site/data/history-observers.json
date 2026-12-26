@@ -1729,5 +1729,38 @@
    "open-powder-ensemble": 11.05,
    "open-powder-ml": 19.92
   }
+ },
+ {
+  "round_id": "2026-12-20",
+  "biggest_24h": {
+   "station_id": "US1VTCH0007:VT:GHCND",
+   "resort": "Cochran's Ski Area (8 km)",
+   "inches": 15.0
+  },
+  "qc": {
+   "station_horizons_valid": 903,
+   "station_horizons_voided": 4002
+  },
+  "teams": {
+   "baseline-aifs": 27.03,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 25.27,
+   "baseline-ecmwf": 26.51,
+   "baseline-gem": 7.26,
+   "baseline-gfs": 22.64,
+   "baseline-icon": 34.89,
+   "baseline-nbm": 27.75,
+   "baseline-ndfd": -2.65,
+   "baseline-openmeteo": 8.61,
+   "baseline-persistence": -11.32,
+   "baseline-ukmo": 25.89,
+   "baseline-zeros": 25.04,
+   "deep-powder": 14.56,
+   "house-analog": 17.42,
+   "house-blend": 11.26,
+   "house-gbm": 19.13,
+   "open-powder-ensemble": 16.6,
+   "open-powder-ml": 21.78
+  }
  }
 ]

@@ -56,7 +56,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 132.1
+   "latest_total": 133.5
   },
   {
    "slug": "nohrsc-pkcu1",
@@ -97,25 +97,6 @@
    "latest_total": 64.4
   },
   {
-   "slug": "nohrsc-auda2",
-   "station_id": "AUDA2:AK:NOHRSC",
-   "resort": "Hilltop Ski Area (4 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 52.0
-  },
-  {
    "slug": "nohrsc-ca-ed-9",
    "station_id": "CA-ED-9:CA:NOHRSC",
    "resort": "Homewood Ski Area (4 km)",
@@ -132,7 +113,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 50.1
+   "latest_total": 53.4
   },
   {
    "slug": "nohrsc-taac1",
@@ -151,7 +132,26 @@
     "2025",
     "2026"
    ],
-   "latest_total": 50.1
+   "latest_total": 53.4
+  },
+  {
+   "slug": "nohrsc-auda2",
+   "station_id": "AUDA2:AK:NOHRSC",
+   "resort": "Hilltop Ski Area (4 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 52.0
   },
   {
    "slug": "nohrsc-wtpc2",
@@ -208,7 +208,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 45.5
+   "latest_total": 47.4
   },
   {
    "slug": "nohrsc-tahc1",
@@ -266,6 +266,22 @@
     "2026"
    ],
    "latest_total": 36.7
+  },
+  {
+   "slug": "nohrsc-clum4",
+   "station_id": "CLUM4:MI:NOHRSC",
+   "resort": "Calumet-Tamarack",
+   "seasons": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 33.8
   },
   {
    "slug": "nohrsc-pdlm4",
@@ -344,22 +360,6 @@
    "latest_total": 28.0
   },
   {
-   "slug": "nohrsc-clum4",
-   "station_id": "CLUM4:MI:NOHRSC",
-   "resort": "Calumet-Tamarack",
-   "seasons": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 25.8
-  },
-  {
    "slug": "nohrsc-relm8",
    "station_id": "RELM8:MT:NOHRSC",
    "resort": "Red Lodge Mountain (9 km)",
@@ -395,7 +395,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 24.8
+   "latest_total": 24.9
   },
   {
    "slug": "nohrsc-sbtc2",
@@ -415,6 +415,21 @@
     "2026"
    ],
    "latest_total": 24.1
+  },
+  {
+   "slug": "nohrsc-gkbn3",
+   "station_id": "GKBN3:NH:NOHRSC",
+   "resort": "Gray Knob",
+   "seasons": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 24.0
   },
   {
    "slug": "nohrsc-ca-nv-47",
@@ -451,21 +466,6 @@
    "latest_total": 23.0
   },
   {
-   "slug": "nohrsc-gkbn3",
-   "station_id": "GKBN3:NH:NOHRSC",
-   "resort": "Gray Knob",
-   "seasons": [
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 22.0
-  },
-  {
    "slug": "nohrsc-mtlt1",
    "station_id": "MTLT1:TN:NOHRSC",
    "resort": "Gatlinburg",
@@ -483,6 +483,25 @@
     "2026"
    ],
    "latest_total": 22.0
+  },
+  {
+   "slug": "nohrsc-id-am-2",
+   "station_id": "ID-AM-2:ID:NOHRSC",
+   "resort": "Little Ski Hill (1 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 21.3
   },
   {
    "slug": "nohrsc-bocc1",
@@ -521,6 +540,25 @@
     "2026"
    ],
    "latest_total": 20.5
+  },
+  {
+   "slug": "nohrsc-hghn6",
+   "station_id": "HGHN6:NY:NOHRSC",
+   "resort": "Highmarket",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 20.1
   },
   {
    "slug": "nohrsc-sd-lw-6",
@@ -576,6 +614,25 @@
    "latest_total": 17.5
   },
   {
+   "slug": "nohrsc-caaw2",
+   "station_id": "CAAW2:WV:NOHRSC",
+   "resort": "Timberline Mountain (5 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 17.3
+  },
+  {
    "slug": "nohrsc-mt-fh-2",
    "station_id": "MT-FH-2:MT:NOHRSC",
    "resort": "Kalispell 10.1 Sw",
@@ -595,25 +652,6 @@
    "latest_total": 17.2
   },
   {
-   "slug": "nohrsc-caaw2",
-   "station_id": "CAAW2:WV:NOHRSC",
-   "resort": "Timberline Mountain (5 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 17.0
-  },
-  {
    "slug": "nohrsc-mt-cb-5",
    "station_id": "MT-CB-5:MT:NOHRSC",
    "resort": "Red Lodge Mountain (6 km)",
@@ -631,25 +669,6 @@
     "2026"
    ],
    "latest_total": 17.0
-  },
-  {
-   "slug": "nohrsc-id-am-2",
-   "station_id": "ID-AM-2:ID:NOHRSC",
-   "resort": "Little Ski Hill (1 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 16.8
   },
   {
    "slug": "nohrsc-id-tt-1",
@@ -688,25 +707,6 @@
     "2026"
    ],
    "latest_total": 16.5
-  },
-  {
-   "slug": "nohrsc-hghn6",
-   "station_id": "HGHN6:NY:NOHRSC",
-   "resort": "Highmarket",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 16.0
   },
   {
    "slug": "nohrsc-nm-ot-1",
@@ -1062,7 +1062,45 @@
     "2025",
     "2026"
    ],
+   "latest_total": 11.7
+  },
+  {
+   "slug": "nohrsc-jefv1",
+   "station_id": "JEFV1:VT:NOHRSC",
+   "resort": "Smugglers' Notch Resort (2 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
    "latest_total": 11.4
+  },
+  {
+   "slug": "nohrsc-vt-ws-19",
+   "station_id": "VT-WS-19:VT:NOHRSC",
+   "resort": "Bolton Valley Resort (7 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 11.2
   },
   {
    "slug": "nohrsc-fism1",
@@ -1084,25 +1122,6 @@
    "latest_total": 11.0
   },
   {
-   "slug": "nohrsc-jefv1",
-   "station_id": "JEFV1:VT:NOHRSC",
-   "resort": "Smugglers' Notch Resort (2 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 10.8
-  },
-  {
    "slug": "nohrsc-vt-ol-1",
    "station_id": "VT-OL-1:VT:NOHRSC",
    "resort": "Jay Peak Resort (7 km)",
@@ -1119,7 +1138,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 10.7
+   "latest_total": 11.0
   },
   {
    "slug": "nohrsc-joso3",
@@ -1214,25 +1233,6 @@
     "2026"
    ],
    "latest_total": 10.0
-  },
-  {
-   "slug": "nohrsc-vt-ws-19",
-   "station_id": "VT-WS-19:VT:NOHRSC",
-   "resort": "Bolton Valley Resort (7 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 9.8
   },
   {
    "slug": "nohrsc-ut-sm-12",
@@ -1507,15 +1507,10 @@
    "latest_total": 7.8
   },
   {
-   "slug": "nohrsc-md-gr-4",
-   "station_id": "MD-GR-4:MD:NOHRSC",
-   "resort": "Wisp Resort (8 km)",
+   "slug": "nohrsc-vt-ws-41",
+   "station_id": "VT-WS-41:VT:NOHRSC",
+   "resort": "Sugarbush Resort (10 km)",
    "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
     "2021",
     "2022",
     "2023",
@@ -1544,10 +1539,12 @@
    "latest_total": 6.9
   },
   {
-   "slug": "nohrsc-vt-ws-41",
-   "station_id": "VT-WS-41:VT:NOHRSC",
-   "resort": "Sugarbush Resort (10 km)",
+   "slug": "nohrsc-ma-be-21",
+   "station_id": "MA-BE-21:MA:NOHRSC",
+   "resort": "Mount Greylock Ski Club (9 km)",
    "seasons": [
+    "2019",
+    "2020",
     "2021",
     "2022",
     "2023",
@@ -1555,7 +1552,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 6.9
+   "latest_total": 6.5
   },
   {
    "slug": "nohrsc-vt-bn-3",
@@ -1615,22 +1612,6 @@
    "latest_total": 6.3
   },
   {
-   "slug": "nohrsc-ma-be-21",
-   "station_id": "MA-BE-21:MA:NOHRSC",
-   "resort": "Mount Greylock Ski Club (9 km)",
-   "seasons": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 6.2
-  },
-  {
    "slug": "nohrsc-ehym3",
    "station_id": "EHYM3:MA:NOHRSC",
    "resort": "Berkshire East Ski Resort (5 km)",
@@ -1648,6 +1629,25 @@
     "2026"
    ],
    "latest_total": 5.9
+  },
+  {
+   "slug": "nohrsc-md-gr-4",
+   "station_id": "MD-GR-4:MD:NOHRSC",
+   "resort": "Wisp Resort (8 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 5.4
   },
   {
    "slug": "nohrsc-nh-gr-46",
@@ -1724,6 +1724,24 @@
    "latest_total": 3.9
   },
   {
+   "slug": "nohrsc-ma-be-2",
+   "station_id": "MA-BE-2:MA:NOHRSC",
+   "resort": "Ski Butternut (4 km)",
+   "seasons": [
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 3.9
+  },
+  {
    "slug": "nohrsc-hghn4",
    "station_id": "HGHN4:NJ:NOHRSC",
    "resort": "National Winter Activity Center (3 km)",
@@ -1782,24 +1800,6 @@
    "resort": "Kingfield",
    "seasons": [
     "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 3.7
-  },
-  {
-   "slug": "nohrsc-ma-be-2",
-   "station_id": "MA-BE-2:MA:NOHRSC",
-   "resort": "Ski Butternut (4 km)",
-   "seasons": [
     "2017",
     "2018",
     "2019",
@@ -2161,6 +2161,25 @@
    "latest_total": 0.5
   },
   {
+   "slug": "nohrsc-oh-rc-9",
+   "station_id": "OH-RC-9:OH:NOHRSC",
+   "resort": "Mansfield 5.1 Wsw",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 0.5
+  },
+  {
    "slug": "nohrsc-wcsa3",
    "station_id": "WCSA3:AZ:NOHRSC",
    "resort": "Willow Canyon",
@@ -2221,25 +2240,6 @@
    "station_id": "IL-CK-278:IL:NOHRSC",
    "resort": "Villa Olivia (9 km)",
    "seasons": [
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 0.4
-  },
-  {
-   "slug": "nohrsc-oh-rc-9",
-   "station_id": "OH-RC-9:OH:NOHRSC",
-   "resort": "Mansfield 5.1 Wsw",
-   "seasons": [
-    "2016",
-    "2017",
     "2018",
     "2019",
     "2020",

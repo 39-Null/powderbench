@@ -789,5 +789,36 @@
    "house-gbm": 88.13,
    "open-powder-ml": 86.53
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "11121:JP:JMA",
+   "resort": "Numakawa",
+   "inches": 2.0
+  },
+  "qc": {
+   "station_horizons_valid": 792,
+   "station_horizons_voided": 3
+  },
+  "teams": {
+   "baseline-aifs": 42.76,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 44.89,
+   "baseline-ecmwf": 46.52,
+   "baseline-gem": 42.83,
+   "baseline-gfs": 48.29,
+   "baseline-icon": 47.61,
+   "baseline-jma": 43.52,
+   "baseline-openmeteo": 41.18,
+   "baseline-persistence": 38.78,
+   "baseline-ukmo": 52.75,
+   "baseline-zeros": 32.79,
+   "deep-powder": 65.47,
+   "house-analog": 60.54,
+   "house-blend": 55.2,
+   "house-gbm": 70.05,
+   "open-powder-ml": 56.63
+  }
  }
 ]

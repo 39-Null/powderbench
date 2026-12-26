@@ -614,5 +614,35 @@
    "house-blend": 36.35,
    "open-powder-ml": 26.66
   }
+ },
+ {
+  "round_id": "2026-12-22",
+  "biggest_24h": {
+   "station_id": "AYTA2:AK:NOHRSC",
+   "resort": "Alyeska Resort",
+   "inches": 26.0
+  },
+  "qc": {
+   "station_horizons_valid": 5413,
+   "station_horizons_voided": 3281
+  },
+  "teams": {
+   "baseline-aifs": 32.28,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 33.9,
+   "baseline-ecmwf": 32.84,
+   "baseline-gem": 18.33,
+   "baseline-gfs": 37.67,
+   "baseline-icon": 30.97,
+   "baseline-nbm": 33.58,
+   "baseline-ndfd": -5.38,
+   "baseline-openmeteo": 28.85,
+   "baseline-persistence": -63.19,
+   "baseline-ukmo": 26.17,
+   "baseline-wpc": 24.85,
+   "baseline-zeros": -8.71,
+   "house-blend": 42.04,
+   "open-powder-ml": 33.8
+  }
  }
 ]
