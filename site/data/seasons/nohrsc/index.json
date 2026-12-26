@@ -18,7 +18,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 293.3
+   "latest_total": 297.3
   },
   {
    "slug": "nohrsc-ayma2",
@@ -37,7 +37,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 197.4
+   "latest_total": 200.4
   },
   {
    "slug": "nohrsc-atau1",
@@ -75,7 +75,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 84.3
+   "latest_total": 86.8
   },
   {
    "slug": "nohrsc-ayba2",
@@ -94,7 +94,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 64.4
+   "latest_total": 66.4
   },
   {
    "slug": "nohrsc-ca-ed-9",
@@ -113,7 +113,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 53.4
+   "latest_total": 54.5
   },
   {
    "slug": "nohrsc-taac1",
@@ -170,7 +170,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 48.9
+   "latest_total": 50.4
   },
   {
    "slug": "nohrsc-clxc2",
@@ -268,6 +268,25 @@
    "latest_total": 36.7
   },
   {
+   "slug": "nohrsc-wy-nt-50",
+   "station_id": "WY-NT-50:WY:NOHRSC",
+   "resort": "Casper 0.7 Nw",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 35.8
+  },
+  {
    "slug": "nohrsc-clum4",
    "station_id": "CLUM4:MI:NOHRSC",
    "resort": "Calumet-Tamarack",
@@ -301,25 +320,6 @@
     "2026"
    ],
    "latest_total": 33.2
-  },
-  {
-   "slug": "nohrsc-wy-nt-50",
-   "station_id": "WY-NT-50:WY:NOHRSC",
-   "resort": "Casper 0.7 Nw",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 33.0
   },
   {
    "slug": "nohrsc-ognu1",
@@ -357,7 +357,45 @@
     "2025",
     "2026"
    ],
-   "latest_total": 28.0
+   "latest_total": 28.3
+  },
+  {
+   "slug": "nohrsc-sbtc2",
+   "station_id": "SBTC2:CO:NOHRSC",
+   "resort": "Howelson Hill Ski Area (3 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 27.8
+  },
+  {
+   "slug": "nohrsc-bocc1",
+   "station_id": "BOCC1:CA:NOHRSC",
+   "resort": "Boca",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 26.9
   },
   {
    "slug": "nohrsc-relm8",
@@ -398,25 +436,6 @@
    "latest_total": 24.9
   },
   {
-   "slug": "nohrsc-sbtc2",
-   "station_id": "SBTC2:CO:NOHRSC",
-   "resort": "Howelson Hill Ski Area (3 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 24.1
-  },
-  {
    "slug": "nohrsc-gkbn3",
    "station_id": "GKBN3:NH:NOHRSC",
    "resort": "Gray Knob",
@@ -448,7 +467,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 23.1
+   "latest_total": 23.3
   },
   {
    "slug": "nohrsc-id-bk-27",
@@ -502,25 +521,6 @@
     "2026"
    ],
    "latest_total": 21.3
-  },
-  {
-   "slug": "nohrsc-bocc1",
-   "station_id": "BOCC1:CA:NOHRSC",
-   "resort": "Boca",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 20.9
   },
   {
    "slug": "nohrsc-cldn5",
@@ -577,7 +577,26 @@
     "2025",
     "2026"
    ],
-   "latest_total": 19.1
+   "latest_total": 19.4
+  },
+  {
+   "slug": "nohrsc-id-tt-1",
+   "station_id": "ID-TT-1:ID:NOHRSC",
+   "resort": "Driggs 3.4 Nne",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 19.3
   },
   {
    "slug": "nohrsc-edeu1",
@@ -669,25 +688,6 @@
     "2026"
    ],
    "latest_total": 17.0
-  },
-  {
-   "slug": "nohrsc-id-tt-1",
-   "station_id": "ID-TT-1:ID:NOHRSC",
-   "resort": "Driggs 3.4 Nne",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 16.8
   },
   {
    "slug": "nohrsc-rgnm1",

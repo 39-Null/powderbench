@@ -8,16 +8,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 177.0
-  },
-  {
-   "slug": "sugar-bowl",
-   "station_id": "sugar-bowl:US:RESORT",
-   "resort": "Sugar Bowl",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 172.0
+   "latest_total": 185.0
   },
   {
    "slug": "mt-baker",
@@ -26,7 +17,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 170.0
+   "latest_total": 173.0
+  },
+  {
+   "slug": "sugar-bowl",
+   "station_id": "sugar-bowl:US:RESORT",
+   "resort": "Sugar Bowl",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 173.0
   },
   {
    "slug": "timberline",
@@ -35,7 +35,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 163.0
+   "latest_total": 169.0
   },
   {
    "slug": "alta",
@@ -44,7 +44,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 136.0
+   "latest_total": 140.0
   },
   {
    "slug": "lookout-pass",
@@ -53,7 +53,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 113.0
+   "latest_total": 121.0
   },
   {
    "slug": "mt-hood-meadows",
@@ -62,7 +62,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 109.0
+   "latest_total": 115.0
   },
   {
    "slug": "49-degrees-north",
@@ -71,7 +71,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 104.0
+   "latest_total": 110.0
   },
   {
    "slug": "castle-mountain",
@@ -80,7 +80,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 96.0
+   "latest_total": 98.0
   },
   {
    "slug": "lake-louise",
@@ -89,7 +89,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 79.1
+   "latest_total": 80.7
   },
   {
    "slug": "mission-ridge",
@@ -116,7 +116,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 64.0
+   "latest_total": 65.0
   },
   {
    "slug": "lost-trail",
@@ -125,7 +125,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 63.0
+   "latest_total": 65.0
   },
   {
    "slug": "red-mountain",
@@ -143,7 +143,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 49.6
+   "latest_total": 50.7
   },
   {
    "slug": "silver-star",
@@ -179,7 +179,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 38.0
+   "latest_total": 40.0
   },
   {
    "slug": "monarch",
@@ -188,7 +188,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 35.0
+   "latest_total": 38.0
+  },
+  {
+   "slug": "telluride",
+   "station_id": "telluride:US:RESORT",
+   "resort": "Telluride",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 33.0
   },
   {
    "slug": "red-river",
@@ -200,13 +209,13 @@
    "latest_total": 32.0
   },
   {
-   "slug": "telluride",
-   "station_id": "telluride:US:RESORT",
-   "resort": "Telluride",
+   "slug": "saddleback",
+   "station_id": "saddleback:US:RESORT",
+   "resort": "Saddleback",
    "seasons": [
     "2026"
    ],
-   "latest_total": 31.0
+   "latest_total": 28.0
   },
   {
    "slug": "le-massif",
@@ -218,22 +227,13 @@
    "latest_total": 27.5
   },
   {
-   "slug": "saddleback",
-   "station_id": "saddleback:US:RESORT",
-   "resort": "Saddleback",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 26.0
-  },
-  {
    "slug": "sundance",
    "station_id": "sundance:US:RESORT",
    "resort": "Sundance Mountain Resort",
    "seasons": [
     "2026"
    ],
-   "latest_total": 26.0
+   "latest_total": 27.0
   },
   {
    "slug": "jay-peak",
@@ -242,7 +242,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 24.5
+   "latest_total": 26.0
   },
   {
    "slug": "montana-snowbowl",
@@ -251,7 +251,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 24.0
+   "latest_total": 25.0
   },
   {
    "slug": "bolton-valley",
@@ -260,7 +260,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 19.0
+   "latest_total": 20.5
   },
   {
    "slug": "blacktail",
@@ -281,6 +281,15 @@
    "latest_total": 14.0
   },
   {
+   "slug": "timberline-wv",
+   "station_id": "timberline-wv:US:RESORT",
+   "resort": "Timberline WV",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 13.0
+  },
+  {
    "slug": "mont-orford",
    "station_id": "mont-orford:CA:RESORT",
    "resort": "Mont Orford",
@@ -299,18 +308,18 @@
    "latest_total": 10.0
   },
   {
-   "slug": "timberline-wv",
-   "station_id": "timberline-wv:US:RESORT",
-   "resort": "Timberline WV",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 10.0
-  },
-  {
    "slug": "caberfae",
    "station_id": "caberfae:US:RESORT",
    "resort": "Caberfae",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 9.0
+  },
+  {
+   "slug": "crystal-mountain-mi",
+   "station_id": "crystal-mountain-mi:US:RESORT",
+   "resort": "Crystal Mountain",
    "seasons": [
     "2026"
    ],
@@ -324,15 +333,6 @@
     "2026"
    ],
    "latest_total": 7.5
-  },
-  {
-   "slug": "crystal-mountain-mi",
-   "station_id": "crystal-mountain-mi:US:RESORT",
-   "resort": "Crystal Mountain",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 7.0
   },
   {
    "slug": "magic-mountain",
