@@ -836,9 +836,9 @@
    "latest_total": 34.0
   },
   {
-   "slug": "copper",
-   "station_id": "415:CO:SNTL",
-   "resort": "Copper Mountain",
+   "slug": "vail",
+   "station_id": "842:CO:SNTL",
+   "resort": "Vail",
    "seasons": [
     "2015",
     "2016",
@@ -853,12 +853,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 33.0
+   "latest_total": 34.0
   },
   {
-   "slug": "vail",
-   "station_id": "842:CO:SNTL",
-   "resort": "Vail",
+   "slug": "copper",
+   "station_id": "415:CO:SNTL",
+   "resort": "Copper Mountain",
    "seasons": [
     "2015",
     "2016",

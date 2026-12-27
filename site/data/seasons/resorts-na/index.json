@@ -8,16 +8,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 185.0
-  },
-  {
-   "slug": "mt-baker",
-   "station_id": "mt-baker:US:RESORT",
-   "resort": "Mt Baker",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 173.0
+   "latest_total": 199.0
   },
   {
    "slug": "sugar-bowl",
@@ -26,7 +17,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 173.0
+   "latest_total": 194.0
+  },
+  {
+   "slug": "mt-baker",
+   "station_id": "mt-baker:US:RESORT",
+   "resort": "Mt Baker",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 187.0
   },
   {
    "slug": "timberline",
@@ -35,7 +35,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 169.0
+   "latest_total": 179.0
   },
   {
    "slug": "alta",
@@ -44,7 +44,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 140.0
+   "latest_total": 142.0
   },
   {
    "slug": "lookout-pass",
@@ -53,7 +53,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 121.0
+   "latest_total": 125.0
   },
   {
    "slug": "mt-hood-meadows",
@@ -62,7 +62,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 115.0
+   "latest_total": 122.9
   },
   {
    "slug": "49-degrees-north",
@@ -71,7 +71,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 110.0
+   "latest_total": 119.0
   },
   {
    "slug": "castle-mountain",
@@ -80,7 +80,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 98.0
+   "latest_total": 100.0
   },
   {
    "slug": "lake-louise",
@@ -89,7 +89,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 80.7
+   "latest_total": 81.5
   },
   {
    "slug": "mission-ridge",
@@ -98,7 +98,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 73.0
+   "latest_total": 78.0
+  },
+  {
+   "slug": "bogus-basin",
+   "station_id": "bogus-basin:US:RESORT",
+   "resort": "Bogus Basin",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 72.0
   },
   {
    "slug": "wolf-creek",
@@ -110,13 +119,13 @@
    "latest_total": 68.5
   },
   {
-   "slug": "bogus-basin",
-   "station_id": "bogus-basin:US:RESORT",
-   "resort": "Bogus Basin",
+   "slug": "red-mountain",
+   "station_id": "red-mountain:CA:RESORT",
+   "resort": "Red Mountain",
    "seasons": [
     "2026"
    ],
-   "latest_total": 65.0
+   "latest_total": 64.9
   },
   {
    "slug": "lost-trail",
@@ -125,16 +134,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 65.0
+   "latest_total": 63.0
   },
   {
-   "slug": "red-mountain",
-   "station_id": "red-mountain:CA:RESORT",
-   "resort": "Red Mountain",
+   "slug": "mt-spokane",
+   "station_id": "mt-spokane:US:RESORT",
+   "resort": "Mt Spokane",
    "seasons": [
     "2026"
    ],
-   "latest_total": 60.6
+   "latest_total": 55.0
   },
   {
    "slug": "marmot-basin",
@@ -152,25 +161,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 48.0
-  },
-  {
-   "slug": "mt-spokane",
-   "station_id": "mt-spokane:US:RESORT",
-   "resort": "Mt Spokane",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 47.0
-  },
-  {
-   "slug": "panorama",
-   "station_id": "panorama:CA:RESORT",
-   "resort": "Panorama Mountain Resort",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 40.1
+   "latest_total": 48.4
   },
   {
    "slug": "discovery-basin",
@@ -179,7 +170,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 40.0
+   "latest_total": 42.0
+  },
+  {
+   "slug": "panorama",
+   "station_id": "panorama:CA:RESORT",
+   "resort": "Panorama Mountain Resort",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 41.3
   },
   {
    "slug": "monarch",
@@ -251,7 +251,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 25.0
+   "latest_total": 26.0
   },
   {
    "slug": "bolton-valley",

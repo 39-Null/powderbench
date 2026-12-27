@@ -73,10 +73,10 @@
    "last_round": "2026-12-23",
    "qc_valid_share": 0.792,
    "latest_scrape": {
-    "at": "2026-12-26T20:35:45+00:00",
+    "at": "2026-12-27T17:42:48+00:00",
     "status": {
-     "ok": 39,
-     "no_report": 8,
+     "ok": 40,
+     "no_report": 7,
      "http_error": 1
     }
    }
