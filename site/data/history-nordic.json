@@ -822,5 +822,34 @@
    "house-gbm": 13.78,
    "open-powder-ml": 10.28
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "127570:SE:SMHI",
+   "resort": "\u00c5kroken D",
+   "inches": 15.0
+  },
+  "qc": {
+   "station_horizons_valid": 581,
+   "station_horizons_voided": 52
+  },
+  "teams": {
+   "baseline-aifs": -2.97,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 23.28,
+   "baseline-ecmwf": 16.12,
+   "baseline-gem": -25.08,
+   "baseline-gfs": -9.43,
+   "baseline-icon": 29.19,
+   "baseline-openmeteo": 17.99,
+   "baseline-persistence": -41.99,
+   "baseline-ukmo": 27.6,
+   "baseline-zeros": -18.0,
+   "house-analog": 10.08,
+   "house-blend": 7.54,
+   "house-gbm": 25.35,
+   "open-powder-ml": 21.72
+  }
  }
 ]

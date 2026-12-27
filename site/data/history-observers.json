@@ -1762,5 +1762,39 @@
    "open-powder-ensemble": 16.6,
    "open-powder-ml": 21.78
   }
+ },
+ {
+  "round_id": "2026-12-21",
+  "biggest_24h": {
+   "station_id": "1152105:BC:ECCC",
+   "resort": "Cranbrook A",
+   "inches": 9.8
+  },
+  "qc": {
+   "station_horizons_valid": 89,
+   "station_horizons_voided": 4816
+  },
+  "teams": {
+   "baseline-aifs": 32.29,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 6.92,
+   "baseline-ecmwf": 20.02,
+   "baseline-gem": 8.97,
+   "baseline-gfs": 17.52,
+   "baseline-icon": 31.17,
+   "baseline-nbm": -18.35,
+   "baseline-ndfd": -20.49,
+   "baseline-openmeteo": -24.74,
+   "baseline-persistence": 41.92,
+   "baseline-ukmo": 18.53,
+   "baseline-wpc": -49.1,
+   "baseline-zeros": 25.51,
+   "deep-powder": 2.1,
+   "house-analog": 3.03,
+   "house-blend": -4.2,
+   "house-gbm": 9.6,
+   "open-powder-ensemble": -14.86,
+   "open-powder-ml": -3.97
+  }
  }
 ]

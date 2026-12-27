@@ -1551,5 +1551,38 @@
    "open-powder-ensemble": 53.55,
    "open-powder-ml": 47.99
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "mt-baker:US:RESORT",
+   "resort": "Mt Baker",
+   "inches": 15.0
+  },
+  "qc": {
+   "station_horizons_valid": 114,
+   "station_horizons_voided": 30
+  },
+  "teams": {
+   "baseline-aifs": 23.85,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 33.01,
+   "baseline-ecmwf": 28.83,
+   "baseline-gem": 40.38,
+   "baseline-gfs": 27.7,
+   "baseline-icon": 25.8,
+   "baseline-nbm": 41.68,
+   "baseline-ndfd": 7.58,
+   "baseline-openmeteo": 29.1,
+   "baseline-persistence": -51.66,
+   "baseline-ukmo": 41.58,
+   "baseline-zeros": -11.2,
+   "deep-powder": 43.75,
+   "house-analog": 45.52,
+   "house-blend": 50.5,
+   "house-gbm": 55.09,
+   "open-powder-ensemble": 51.29,
+   "open-powder-ml": 43.02
+  }
  }
 ]

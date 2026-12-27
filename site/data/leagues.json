@@ -8,16 +8,16 @@
   "measured": false,
   "n_stations": 1043,
   "n_featured": 45,
-  "n_rounds_resolved": 88,
+  "n_rounds_resolved": 89,
   "health": {
-   "last_round": "2026-12-23",
-   "qc_valid_share": 0.929
+   "last_round": "2026-12-24",
+   "qc_valid_share": 0.92
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-27T00:00:00+00:00"
+   "round_id": "2026-12-28",
+   "cutoff_utc": "2026-12-28T00:00:00+00:00"
   },
-  "last_resolved": "2026-12-23"
+  "last_resolved": "2026-12-24"
  },
  {
   "name": "observers",
@@ -28,16 +28,16 @@
   "measured": true,
   "n_stations": 1635,
   "n_featured": 98,
-  "n_rounds_resolved": 61,
+  "n_rounds_resolved": 62,
   "health": {
-   "last_round": "2026-12-20",
-   "qc_valid_share": 0.184
+   "last_round": "2026-12-21",
+   "qc_valid_share": 0.018
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-27T00:00:00+00:00"
+   "round_id": "2026-12-28",
+   "cutoff_utc": "2026-12-28T00:00:00+00:00"
   },
-  "last_resolved": "2026-12-20"
+  "last_resolved": "2026-12-21"
  },
  {
   "name": "nohrsc",
@@ -48,16 +48,16 @@
   "measured": true,
   "n_stations": 2898,
   "n_featured": 132,
-  "n_rounds_resolved": 22,
+  "n_rounds_resolved": 23,
   "health": {
-   "last_round": "2026-12-22",
+   "last_round": "2026-12-23",
    "qc_valid_share": 0.623
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-27T00:00:00+00:00"
+   "round_id": "2026-12-28",
+   "cutoff_utc": "2026-12-28T00:00:00+00:00"
   },
-  "last_resolved": "2026-12-22"
+  "last_resolved": "2026-12-23"
  },
  {
   "name": "resorts-na",
@@ -68,24 +68,24 @@
   "measured": true,
   "n_stations": 48,
   "n_featured": 48,
-  "n_rounds_resolved": 52,
+  "n_rounds_resolved": 53,
   "health": {
-   "last_round": "2026-12-22",
-   "qc_valid_share": 0.799,
+   "last_round": "2026-12-23",
+   "qc_valid_share": 0.792,
    "latest_scrape": {
-    "at": "2026-12-26T17:13:25+00:00",
+    "at": "2026-12-26T20:35:45+00:00",
     "status": {
-     "ok": 40,
-     "no_report": 7,
+     "ok": 39,
+     "no_report": 8,
      "http_error": 1
     }
    }
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-27T00:00:00+00:00"
+   "round_id": "2026-12-28",
+   "cutoff_utc": "2026-12-28T00:00:00+00:00"
   },
-  "last_resolved": "2026-12-22"
+  "last_resolved": "2026-12-23"
  },
  {
   "name": "alps",
@@ -96,16 +96,16 @@
   "measured": true,
   "n_stations": 713,
   "n_featured": 89,
-  "n_rounds_resolved": 51,
+  "n_rounds_resolved": 52,
   "health": {
-   "last_round": "2026-12-22",
-   "qc_valid_share": 0.823
+   "last_round": "2026-12-23",
+   "qc_valid_share": 0.847
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-26T21:00:00+00:00"
+   "round_id": "2026-12-29",
+   "cutoff_utc": "2026-12-28T21:00:00+00:00"
   },
-  "last_resolved": "2026-12-22"
+  "last_resolved": "2026-12-23"
  },
  {
   "name": "japan",
@@ -116,16 +116,16 @@
   "measured": false,
   "n_stations": 265,
   "n_featured": 24,
-  "n_rounds_resolved": 28,
+  "n_rounds_resolved": 29,
   "health": {
-   "last_round": "2026-12-23",
-   "qc_valid_share": 0.996
+   "last_round": "2026-12-24",
+   "qc_valid_share": 0.991
   },
   "open_round": {
-   "round_id": "2026-12-28",
-   "cutoff_utc": "2026-12-27T11:00:00+00:00"
+   "round_id": "2026-12-29",
+   "cutoff_utc": "2026-12-28T11:00:00+00:00"
   },
-  "last_resolved": "2026-12-23"
+  "last_resolved": "2026-12-24"
  },
  {
   "name": "nordic",
@@ -136,16 +136,16 @@
   "measured": false,
   "n_stations": 211,
   "n_featured": 17,
-  "n_rounds_resolved": 29,
+  "n_rounds_resolved": 30,
   "health": {
-   "last_round": "2026-12-23",
-   "qc_valid_share": 0.923
+   "last_round": "2026-12-24",
+   "qc_valid_share": 0.918
   },
   "open_round": {
-   "round_id": "2026-12-27",
-   "cutoff_utc": "2026-12-26T21:00:00+00:00"
+   "round_id": "2026-12-29",
+   "cutoff_utc": "2026-12-28T21:00:00+00:00"
   },
-  "last_resolved": "2026-12-23"
+  "last_resolved": "2026-12-24"
  },
  {
   "name": "world",
@@ -156,16 +156,16 @@
   "measured": false,
   "n_stations": 123,
   "n_featured": 5,
-  "n_rounds_resolved": 25,
+  "n_rounds_resolved": 26,
   "health": {
-   "last_round": "2026-12-20",
-   "qc_valid_share": 0.889
+   "last_round": "2026-12-21",
+   "qc_valid_share": 0.856
   },
   "open_round": {
-   "round_id": "2026-12-28",
-   "cutoff_utc": "2026-12-27T11:00:00+00:00"
+   "round_id": "2026-12-29",
+   "cutoff_utc": "2026-12-28T11:00:00+00:00"
   },
-  "last_resolved": "2026-12-20"
+  "last_resolved": "2026-12-21"
  },
  {
   "name": "era5",
@@ -198,7 +198,7 @@
    "last_round": "2026-10-31",
    "qc_valid_share": 0.692,
    "latest_scrape": {
-    "at": "2026-12-26T13:27:09+00:00",
+    "at": "2026-12-27T13:03:58+00:00",
     "status": {
      "no_report": 3,
      "ok": 9

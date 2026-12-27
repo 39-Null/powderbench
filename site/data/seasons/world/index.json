@@ -2,24 +2,6 @@
  "season_start_month": 10,
  "stations": [
   {
-   "slug": "mf-65481400",
-   "station_id": "65481400:FR:MFHN",
-   "resort": "Grand Tourmalet",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025"
-   ],
-   "latest_total": 174.4
-  },
-  {
    "slug": "chmi-11420",
    "station_id": "0-203-0-11420:CZ:CHMI",
    "resort": "Skiare\u00e1l Kl\u00ednovec",
@@ -89,6 +71,25 @@
     "2017",
     "2018",
     "2019",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 0.0
+  },
+  {
+   "slug": "mf-65481400",
+   "station_id": "65481400:FR:MFHN",
+   "resort": "Grand Tourmalet",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
     "2021",
     "2022",
     "2023",

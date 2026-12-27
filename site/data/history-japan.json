@@ -820,5 +820,34 @@
    "house-gbm": 70.05,
    "open-powder-ml": 56.63
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "12471:JP:JMA",
+   "resort": "Sounkyo",
+   "inches": 7.9
+  },
+  "qc": {
+   "station_horizons_valid": 788,
+   "station_horizons_voided": 7
+  },
+  "teams": {
+   "baseline-aifs": -14.63,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": -4.04,
+   "baseline-ecmwf": 0.28,
+   "baseline-gem": -5.27,
+   "baseline-gfs": 10.6,
+   "baseline-icon": -10.8,
+   "baseline-jma": -1.06,
+   "baseline-openmeteo": -7.63,
+   "baseline-persistence": -40.76,
+   "baseline-ukmo": 17.78,
+   "baseline-zeros": -45.04,
+   "house-analog": 24.42,
+   "house-blend": 24.04,
+   "house-gbm": 36.25
+  }
  }
 ]

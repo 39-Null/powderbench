@@ -38,7 +38,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 161.8
+   "latest_total": 174.4
   },
   {
    "slug": "slf-5wj0",
@@ -218,7 +218,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 87.1
+   "latest_total": 86.5
+  },
+  {
+   "slug": "geo-66",
+   "station_id": "66:AT:GEO",
+   "resort": "Obergurgl-Hochgurgl",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 85.0
   },
   {
    "slug": "lwdt-ttux2",
@@ -375,26 +395,6 @@
    "latest_total": 70.0
   },
   {
-   "slug": "geo-66",
-   "station_id": "66:AT:GEO",
-   "resort": "Obergurgl-Hochgurgl",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 69.7
-  },
-  {
    "slug": "slf-5pl0",
    "station_id": "5PL0:CH:SLF",
    "resort": "Laax",
@@ -432,7 +432,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 63.4
+   "latest_total": 63.5
   },
   {
    "slug": "slf-7sn0",
@@ -838,26 +838,6 @@
    "latest_total": 45.1
   },
   {
-   "slug": "slf-7mz0",
-   "station_id": "7MZ0:CH:SLF",
-   "resort": "St. Moritz",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 40.3
-  },
-  {
    "slug": "provbz-06090sf",
    "station_id": "06090SF:IT:PROVBZ",
    "resort": "Sulden",
@@ -1006,6 +986,26 @@
     "2026"
    ],
    "latest_total": 33.9
+  },
+  {
+   "slug": "slf-7mz0",
+   "station_id": "7MZ0:CH:SLF",
+   "resort": "St. Moritz",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 33.2
   },
   {
    "slug": "geo-14310",
@@ -1210,7 +1210,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 25.2
+   "latest_total": 26.0
   },
   {
    "slug": "nivo-07895",
@@ -1230,7 +1230,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 24.0
+   "latest_total": 24.4
   },
   {
    "slug": "slf-4sf0",
@@ -1253,6 +1253,20 @@
    "latest_total": 23.2
   },
   {
+   "slug": "nivo-07918",
+   "station_id": "07918:FR:NIVO",
+   "resort": "Val Thorens",
+   "seasons": [
+    "2015",
+    "2016",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 22.8
+  },
+  {
    "slug": "meteotn-26sp",
    "station_id": "26SP:IT:METEOTN",
    "resort": "Ski Area San Pellegrino - Falcade (3 km)",
@@ -1270,20 +1284,6 @@
     "2026"
    ],
    "latest_total": 22.8
-  },
-  {
-   "slug": "nivo-07918",
-   "station_id": "07918:FR:NIVO",
-   "resort": "Val Thorens",
-   "seasons": [
-    "2015",
-    "2016",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 22.4
   },
   {
    "slug": "geo-121",
@@ -1342,7 +1342,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 19.3
+   "latest_total": 19.7
   },
   {
    "slug": "nivo-07926",
@@ -1452,7 +1452,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 15.0
+   "latest_total": 15.4
   },
   {
    "slug": "slf-4ze0",
@@ -1655,6 +1655,17 @@
    "latest_total": 5.5
   },
   {
+   "slug": "geo-119",
+   "station_id": "119:AT:GEO",
+   "resort": "St. Anton am Arlberg",
+   "seasons": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 5.1
+  },
+  {
    "slug": "dwd-03464",
    "station_id": "03464:DE:DWD",
    "resort": "Nesselwang - Alpspitzbahnen (3 km)",
@@ -1688,17 +1699,6 @@
     "2021",
     "2022",
     "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 4.3
-  },
-  {
-   "slug": "geo-119",
-   "station_id": "119:AT:GEO",
-   "resort": "St. Anton am Arlberg",
-   "seasons": [
     "2024",
     "2025",
     "2026"

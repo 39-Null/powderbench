@@ -668,5 +668,33 @@
    "house-blend": 38.32,
    "open-powder-ml": 87.66
   }
+ },
+ {
+  "round_id": "2026-12-21",
+  "biggest_24h": {
+   "station_id": "31221400:FR:MFHN",
+   "resort": "Peyragudes (2 km)",
+   "inches": 18.9
+  },
+  "qc": {
+   "station_horizons_valid": 316,
+   "station_horizons_voided": 53
+  },
+  "teams": {
+   "baseline-aifs": -9.99,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": -21.08,
+   "baseline-ecmwf": -21.21,
+   "baseline-gem": -6.01,
+   "baseline-gfs": -12.97,
+   "baseline-icon": -23.24,
+   "baseline-openmeteo": -23.24,
+   "baseline-persistence": -24.99,
+   "baseline-ukmo": -24.99,
+   "baseline-zeros": -24.99,
+   "deep-powder": -24.36,
+   "house-blend": -16.32,
+   "open-powder-ml": -10.39
+  }
  }
 ]

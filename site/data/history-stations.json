@@ -2280,5 +2280,39 @@
    "open-powder-ensemble": -21.96,
    "open-powder-ml": -11.27
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "1D17P:BC:MSNT",
+   "resort": "Chilliwack River",
+   "inches": 16.5
+  },
+  "qc": {
+   "station_horizons_valid": 2859,
+   "station_horizons_voided": 249
+  },
+  "teams": {
+   "baseline-aifs": 27.96,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 38.95,
+   "baseline-ecmwf": 30.94,
+   "baseline-gem": 19.23,
+   "baseline-gfs": 21.08,
+   "baseline-icon": 37.91,
+   "baseline-nbm": 12.15,
+   "baseline-ndfd": -52.57,
+   "baseline-openmeteo": 31.46,
+   "baseline-persistence": -127.2,
+   "baseline-ukmo": 29.58,
+   "baseline-zeros": -13.35,
+   "deep-powder": 49.91,
+   "house-analog": 44.07,
+   "house-blend": 39.75,
+   "house-gbm": 43.14,
+   "open-powder-ensemble": 36.2,
+   "open-powder-ml": 51.03,
+   "snotel-physics-ens": 38.58
+  }
  }
 ]

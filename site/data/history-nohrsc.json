@@ -644,5 +644,35 @@
    "house-blend": 42.04,
    "open-powder-ml": 33.8
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "WI-DG-48:WI:NOHRSC",
+   "resort": "Maple 1.0 Ene",
+   "inches": 16.0
+  },
+  "qc": {
+   "station_horizons_valid": 5417,
+   "station_horizons_voided": 3277
+  },
+  "teams": {
+   "baseline-aifs": 29.63,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 24.65,
+   "baseline-ecmwf": 14.82,
+   "baseline-gem": 18.89,
+   "baseline-gfs": 10.92,
+   "baseline-icon": 14.61,
+   "baseline-nbm": 39.21,
+   "baseline-ndfd": 1.01,
+   "baseline-openmeteo": 6.91,
+   "baseline-persistence": -125.81,
+   "baseline-ukmo": 23.81,
+   "baseline-zeros": -13.44,
+   "deep-powder": 28.21,
+   "house-blend": 40.51,
+   "open-powder-ml": 21.29
+  }
  }
 ]
