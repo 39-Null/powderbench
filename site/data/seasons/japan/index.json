@@ -19,7 +19,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 129.1
+   "latest_total": 130.3
   },
   {
    "slug": "jma-16217",
@@ -39,7 +39,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 121.7
+   "latest_total": 122.4
   },
   {
    "slug": "jma-16286",
@@ -59,7 +59,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 111.8
+   "latest_total": 113.0
   },
   {
    "slug": "jma-12442",
@@ -139,7 +139,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 54.7
+   "latest_total": 57.9
   },
   {
    "slug": "jma-48141",
@@ -159,7 +159,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 40.6
+   "latest_total": 42.9
   },
   {
    "slug": "jma-48097",
@@ -279,7 +279,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 22.8
+   "latest_total": 23.6
+  },
+  {
+   "slug": "jma-63071",
+   "station_id": "63071:JP:JMA",
+   "resort": "Sky Valley Ski Area (4 km)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 23.2
   },
   {
    "slug": "jma-42046",
@@ -322,9 +342,9 @@
    "latest_total": 22.0
   },
   {
-   "slug": "jma-63071",
-   "station_id": "63071:JP:JMA",
-   "resort": "Sky Valley Ski Area (4 km)",
+   "slug": "jma-54816",
+   "station_id": "54816:JP:JMA",
+   "resort": "Akakura Onsen Ski Area (6 km)",
    "seasons": [
     "2015",
     "2016",
@@ -339,12 +359,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 21.7
+   "latest_total": 19.7
   },
   {
-   "slug": "jma-54816",
-   "station_id": "54816:JP:JMA",
-   "resort": "Akakura Onsen Ski Area (6 km)",
+   "slug": "jma-67136",
+   "station_id": "67136:JP:JMA",
+   "resort": "Geihoku Kokusai (5 km)",
    "seasons": [
     "2015",
     "2016",
@@ -379,27 +399,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 12.2
-  },
-  {
-   "slug": "jma-67136",
-   "station_id": "67136:JP:JMA",
-   "resort": "Geihoku Kokusai (5 km)",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 11.0
+   "latest_total": 12.6
   },
   {
    "slug": "jma-52051",
@@ -419,7 +419,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 8.7
+   "latest_total": 10.6
+  },
+  {
+   "slug": "jma-67151",
+   "station_id": "67151:JP:JMA",
+   "resort": "Mizuho Highland (7 km)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 6.7
   },
   {
    "slug": "jma-42091",
@@ -445,26 +465,6 @@
    "slug": "jma-60051",
    "station_id": "60051:JP:JMA",
    "resort": "Hakodateyama Ski Resort (5 km)",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 2.0
-  },
-  {
-   "slug": "jma-67151",
-   "station_id": "67151:JP:JMA",
-   "resort": "Mizuho Highland (7 km)",
    "seasons": [
     "2015",
     "2016",

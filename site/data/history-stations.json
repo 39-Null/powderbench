@@ -2314,5 +2314,39 @@
    "open-powder-ml": 51.03,
    "snotel-physics-ens": 38.58
   }
+ },
+ {
+  "round_id": "2026-12-25",
+  "biggest_24h": {
+   "station_id": "1D18P:BC:ASWS",
+   "resort": "Disappointment Lake",
+   "inches": 9.9
+  },
+  "qc": {
+   "station_horizons_valid": 2898,
+   "station_horizons_voided": 210
+  },
+  "teams": {
+   "baseline-aifs": 32.8,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 40.41,
+   "baseline-ecmwf": 26.8,
+   "baseline-gem": 6.5,
+   "baseline-gfs": 33.55,
+   "baseline-icon": 37.56,
+   "baseline-nbm": 22.82,
+   "baseline-ndfd": -19.46,
+   "baseline-openmeteo": 40.97,
+   "baseline-persistence": -18.97,
+   "baseline-ukmo": 31.05,
+   "baseline-zeros": -8.31,
+   "chasing-powder": 45.51,
+   "deep-powder": 56.2,
+   "house-analog": 40.94,
+   "house-blend": 41.17,
+   "house-gbm": 43.43,
+   "open-powder-ensemble": 52.52,
+   "open-powder-ml": 49.82
+  }
  }
 ]

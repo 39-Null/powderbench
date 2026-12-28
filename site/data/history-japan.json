@@ -849,5 +849,36 @@
    "house-blend": 24.04,
    "house-gbm": 36.25
   }
+ },
+ {
+  "round_id": "2026-12-25",
+  "biggest_24h": {
+   "station_id": "23191:JP:JMA",
+   "resort": "Lake Onuma",
+   "inches": 12.2
+  },
+  "qc": {
+   "station_horizons_valid": 787,
+   "station_horizons_voided": 8
+  },
+  "teams": {
+   "baseline-aifs": -3.97,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 15.38,
+   "baseline-ecmwf": 18.99,
+   "baseline-gem": 4.15,
+   "baseline-gfs": 32.55,
+   "baseline-icon": 6.84,
+   "baseline-jma": 23.66,
+   "baseline-openmeteo": 29.38,
+   "baseline-persistence": -39.59,
+   "baseline-ukmo": 39.11,
+   "baseline-zeros": -41.89,
+   "deep-powder": 59.06,
+   "house-analog": 49.1,
+   "house-blend": 50.24,
+   "house-gbm": 51.32,
+   "open-powder-ml": 48.11
+  }
  }
 ]

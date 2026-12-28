@@ -186,6 +186,21 @@
    "latest_total": 44.1
   },
   {
+   "slug": "eccc-1090660",
+   "station_id": "1090660:BC:ECCC",
+   "resort": "Barkerville",
+   "seasons": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 42.5
+  },
+  {
    "slug": "ghcnd-usc00500281",
    "station_id": "USC00500281:AK:GHCND",
    "resort": "Hilltop Ski Area (4 km)",
@@ -222,21 +237,6 @@
     "2026"
    ],
    "latest_total": 40.9
-  },
-  {
-   "slug": "eccc-1090660",
-   "station_id": "1090660:BC:ECCC",
-   "resort": "Barkerville",
-   "seasons": [
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 39.8
   },
   {
    "slug": "ghcnd-us1akab0021",

@@ -1584,5 +1584,39 @@
    "open-powder-ensemble": 51.29,
    "open-powder-ml": 43.02
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "49-degrees-north:US:RESORT",
+   "resort": "49 Degrees North",
+   "inches": 15.0
+  },
+  "qc": {
+   "station_horizons_valid": 118,
+   "station_horizons_voided": 26
+  },
+  "teams": {
+   "baseline-aifs": 27.72,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 38.82,
+   "baseline-ecmwf": 33.31,
+   "baseline-gem": 42.35,
+   "baseline-gfs": 33.69,
+   "baseline-icon": 31.77,
+   "baseline-nbm": 55.14,
+   "baseline-ndfd": 9.12,
+   "baseline-openmeteo": 40.81,
+   "baseline-persistence": -36.77,
+   "baseline-ukmo": 24.56,
+   "baseline-wpc": 48.53,
+   "baseline-zeros": -8.81,
+   "deep-powder": 49.96,
+   "house-analog": 43.65,
+   "house-blend": 56.11,
+   "house-gbm": 52.67,
+   "open-powder-ensemble": 46.16,
+   "open-powder-ml": 48.56
+  }
  }
 ]

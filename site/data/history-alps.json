@@ -1462,5 +1462,35 @@
    "open-powder-ensemble": 38.88,
    "open-powder-ml": 52.73
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "213:AT:GEO",
+   "resort": "M\u00f6lltaler Gletscher (5 km)",
+   "inches": 45.3
+  },
+  "qc": {
+   "station_horizons_valid": 1833,
+   "station_horizons_voided": 306
+  },
+  "teams": {
+   "baseline-aifs": 53.12,
+   "baseline-arome": 41.72,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 55.01,
+   "baseline-ecmwf": 48.93,
+   "baseline-gem": 34.58,
+   "baseline-gfs": 39.97,
+   "baseline-icon": 32.98,
+   "baseline-openmeteo": 39.79,
+   "baseline-ukmo": 50.97,
+   "baseline-zeros": -2.0,
+   "house-analog": 52.94,
+   "house-blend": 54.14,
+   "house-gbm": 51.63,
+   "open-powder-ensemble": 52.73,
+   "open-powder-ml": 50.29
+  }
  }
 ]

@@ -119,7 +119,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 105.0
+   "latest_total": 106.0
   },
   {
    "slug": "donner-sugar-bowl",
@@ -162,20 +162,6 @@
    "latest_total": 100.0
   },
   {
-   "slug": "alta-atwater",
-   "station_id": "1308:UT:SNTL",
-   "resort": "Alta",
-   "seasons": [
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 95.0
-  },
-  {
    "slug": "grand-targhee",
    "station_id": "1082:WY:SNTL",
    "resort": "Grand Targhee",
@@ -193,7 +179,21 @@
     "2025",
     "2026"
    ],
-   "latest_total": 94.0
+   "latest_total": 97.0
+  },
+  {
+   "slug": "alta-atwater",
+   "station_id": "1308:UT:SNTL",
+   "resort": "Alta",
+   "seasons": [
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 95.0
   },
   {
    "slug": "silverton",
@@ -336,6 +336,26 @@
    "latest_total": 80.0
   },
   {
+   "slug": "bridger-bowl",
+   "station_id": "365:MT:SNTL",
+   "resort": "Bridger Bowl",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 77.0
+  },
+  {
    "slug": "snoqualmie",
    "station_id": "672:WA:SNTL",
    "resort": "Snoqualmie / Alpental",
@@ -354,26 +374,6 @@
     "2026"
    ],
    "latest_total": 76.0
-  },
-  {
-   "slug": "bridger-bowl",
-   "station_id": "365:MT:SNTL",
-   "resort": "Bridger Bowl",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 75.0
   },
   {
    "slug": "crested-butte",
@@ -476,6 +476,26 @@
    "latest_total": 64.0
   },
   {
+   "slug": "cooke-city",
+   "station_id": "480:MT:SNTL",
+   "resort": "Cooke City / Beartooths",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 63.0
+  },
+  {
    "slug": "heavenly",
    "station_id": "518:CA:SNTL",
    "resort": "Heavenly",
@@ -516,9 +536,9 @@
    "latest_total": 61.0
   },
   {
-   "slug": "cooke-city",
-   "station_id": "480:MT:SNTL",
-   "resort": "Cooke City / Beartooths",
+   "slug": "jackson-hole",
+   "station_id": "689:WY:SNTL",
+   "resort": "Jackson Hole / Teton Pass",
    "seasons": [
     "2015",
     "2016",
@@ -533,12 +553,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 60.0
+   "latest_total": 57.0
   },
   {
-   "slug": "aspen",
-   "station_id": "542:CO:SNTL",
-   "resort": "Aspen / Highlands",
+   "slug": "togwotee",
+   "station_id": "822:WY:SNTL",
+   "resort": "Togwotee Pass",
    "seasons": [
     "2015",
     "2016",
@@ -553,12 +573,32 @@
     "2025",
     "2026"
    ],
-   "latest_total": 55.0
+   "latest_total": 57.0
   },
   {
    "slug": "big-sky",
    "station_id": "590:MT:SNTL",
    "resort": "Big Sky",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 56.0
+  },
+  {
+   "slug": "aspen",
+   "station_id": "542:CO:SNTL",
+   "resort": "Aspen / Highlands",
    "seasons": [
     "2015",
     "2016",
@@ -616,46 +656,6 @@
    "latest_total": 53.0
   },
   {
-   "slug": "togwotee",
-   "station_id": "822:WY:SNTL",
-   "resort": "Togwotee Pass",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 53.0
-  },
-  {
-   "slug": "jackson-hole",
-   "station_id": "689:WY:SNTL",
-   "resort": "Jackson Hole / Teton Pass",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 51.0
-  },
-  {
    "slug": "telluride",
    "station_id": "586:CO:SNTL",
    "resort": "Telluride",
@@ -676,9 +676,9 @@
    "latest_total": 50.0
   },
   {
-   "slug": "bogus-basin",
-   "station_id": "978:ID:SNTL",
-   "resort": "Bogus Basin",
+   "slug": "mt-baker",
+   "station_id": "909:WA:SNTL",
+   "resort": "Mt. Baker",
    "seasons": [
     "2015",
     "2016",
@@ -693,12 +693,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 49.0
+   "latest_total": 48.0
   },
   {
-   "slug": "mt-baker",
-   "station_id": "909:WA:SNTL",
-   "resort": "Mt. Baker",
+   "slug": "bogus-basin",
+   "station_id": "978:ID:SNTL",
+   "resort": "Bogus Basin",
    "seasons": [
     "2015",
     "2016",
@@ -813,7 +813,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 34.0
+   "latest_total": 35.0
   },
   {
    "slug": "loveland",

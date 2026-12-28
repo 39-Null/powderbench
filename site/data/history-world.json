@@ -696,5 +696,33 @@
    "house-blend": -16.32,
    "open-powder-ml": -10.39
   }
+ },
+ {
+  "round_id": "2026-12-22",
+  "biggest_24h": {
+   "station_id": "65138402:FR:MFHN",
+   "resort": "Cauterets Cirque du Lys",
+   "inches": 15.7
+  },
+  "qc": {
+   "station_horizons_valid": 312,
+   "station_horizons_voided": 57
+  },
+  "teams": {
+   "baseline-aifs": -1.5,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 32.72,
+   "baseline-ecmwf": 34.05,
+   "baseline-gem": 23.7,
+   "baseline-gfs": -23.62,
+   "baseline-icon": 44.52,
+   "baseline-openmeteo": 44.52,
+   "baseline-persistence": -25.93,
+   "baseline-ukmo": -17.11,
+   "baseline-zeros": -25.93,
+   "deep-powder": -11.06,
+   "house-blend": 42.09,
+   "open-powder-ml": 15.75
+  }
  }
 ]

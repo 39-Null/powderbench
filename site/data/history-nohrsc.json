@@ -674,5 +674,35 @@
    "house-blend": 40.51,
    "open-powder-ml": 21.29
   }
+ },
+ {
+  "round_id": "2026-12-24",
+  "biggest_24h": {
+   "station_id": "PDLM4:MI:NOHRSC",
+   "resort": "Painesdale",
+   "inches": 10.7
+  },
+  "qc": {
+   "station_horizons_valid": 5729,
+   "station_horizons_voided": 2965
+  },
+  "teams": {
+   "baseline-aifs": 11.66,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 16.78,
+   "baseline-ecmwf": 9.45,
+   "baseline-gem": 13.0,
+   "baseline-gfs": -3.61,
+   "baseline-icon": 2.13,
+   "baseline-nbm": -15.75,
+   "baseline-ndfd": -13.42,
+   "baseline-openmeteo": -15.18,
+   "baseline-persistence": -133.32,
+   "baseline-ukmo": -15.61,
+   "baseline-zeros": -22.67,
+   "deep-powder": 14.2,
+   "house-blend": 16.13,
+   "open-powder-ml": 10.33
+  }
  }
 ]
