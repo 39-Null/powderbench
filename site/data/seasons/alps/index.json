@@ -58,7 +58,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 114.2
+   "latest_total": 115.0
   },
   {
    "slug": "slf-4la0",
@@ -78,7 +78,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 102.4
+   "latest_total": 102.8
   },
   {
    "slug": "lwdt-isee2",
@@ -101,6 +101,26 @@
    "latest_total": 101.7
   },
   {
+   "slug": "slf-4ru0",
+   "station_id": "4RU0:CH:SLF",
+   "resort": "Verbier",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 92.9
+  },
+  {
    "slug": "lwdt-splo2",
    "station_id": "SPLO2:AT:LWDT",
    "resort": "Serfaus Fiss Ladis",
@@ -119,26 +139,6 @@
     "2026"
    ],
    "latest_total": 92.9
-  },
-  {
-   "slug": "slf-4ru0",
-   "station_id": "4RU0:CH:SLF",
-   "resort": "Verbier",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 91.3
   },
   {
    "slug": "lwdt-tlae2",
@@ -198,7 +198,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 87.2
+   "latest_total": 87.6
   },
   {
    "slug": "lwdt-miog2",
@@ -258,7 +258,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 82.0
+   "latest_total": 82.8
   },
   {
    "slug": "dwd-00745",
@@ -296,7 +296,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 76.8
+   "latest_total": 78.0
   },
   {
    "slug": "lwdt-saul2",
@@ -316,7 +316,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 75.9
+   "latest_total": 76.4
   },
   {
    "slug": "slf-7co0",
@@ -339,6 +339,22 @@
    "latest_total": 73.7
   },
   {
+   "slug": "lwdt-axliz1",
+   "station_id": "AXLIZ1:AT:LWDT",
+   "resort": "Axamer Lizum - Muttereralm",
+   "seasons": [
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 72.9
+  },
+  {
    "slug": "slf-2tr0",
    "station_id": "2TR0:CH:SLF",
    "resort": "Engelberg-Titlis",
@@ -356,23 +372,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 71.1
-  },
-  {
-   "slug": "lwdt-axliz1",
-   "station_id": "AXLIZ1:AT:LWDT",
-   "resort": "Axamer Lizum - Muttereralm",
-   "seasons": [
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 70.4
+   "latest_total": 72.6
   },
   {
    "slug": "provbz-35205sf",
@@ -412,7 +412,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 65.5
+   "latest_total": 67.0
   },
   {
    "slug": "lwdt-sbar2",
@@ -455,6 +455,21 @@
    "latest_total": 62.6
   },
   {
+   "slug": "lwdt-abra2",
+   "station_id": "ABRA2:AT:LWDT",
+   "resort": "Ski Juwel Alpbachtal-Wildsch\u00f6nau",
+   "seasons": [
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 61.3
+  },
+  {
    "slug": "lwdt-nsge2",
    "station_id": "NSGE2:AT:LWDT",
    "resort": "Stubaier Gletscher",
@@ -475,10 +490,15 @@
    "latest_total": 61.1
   },
   {
-   "slug": "lwdt-abra2",
-   "station_id": "ABRA2:AT:LWDT",
-   "resort": "Ski Juwel Alpbachtal-Wildsch\u00f6nau",
+   "slug": "slf-1mr0",
+   "station_id": "1MR0:CH:SLF",
+   "resort": "M\u00fcrren",
    "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
     "2020",
     "2021",
     "2022",
@@ -487,7 +507,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 60.6
+   "latest_total": 59.4
   },
   {
    "slug": "arpal-8009",
@@ -547,12 +567,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 57.7
+   "latest_total": 58.1
   },
   {
-   "slug": "slf-1mr0",
-   "station_id": "1MR0:CH:SLF",
-   "resort": "M\u00fcrren",
+   "slug": "nivo-07893",
+   "station_id": "07893:FR:NIVO",
+   "resort": "Courchevel",
    "seasons": [
     "2015",
     "2016",
@@ -567,12 +587,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 57.5
+   "latest_total": 57.1
   },
   {
-   "slug": "nivo-07893",
-   "station_id": "07893:FR:NIVO",
-   "resort": "Courchevel",
+   "slug": "geo-11306",
+   "station_id": "11306:AT:GEO",
+   "resort": "Warth-Schr\u00f6cken",
    "seasons": [
     "2015",
     "2016",
@@ -608,26 +628,6 @@
     "2026"
    ],
    "latest_total": 56.2
-  },
-  {
-   "slug": "geo-11306",
-   "station_id": "11306:AT:GEO",
-   "resort": "Warth-Schr\u00f6cken",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 55.5
   },
   {
    "slug": "provbz-00390sf",
@@ -708,9 +708,9 @@
    "latest_total": 54.7
   },
   {
-   "slug": "slf-5kk0",
-   "station_id": "5KK0:CH:SLF",
-   "resort": "Klosters",
+   "slug": "slf-2an0",
+   "station_id": "2AN0:CH:SLF",
+   "resort": "Andermatt",
    "seasons": [
     "2015",
     "2016",
@@ -725,7 +725,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 50.8
+   "latest_total": 51.5
   },
   {
    "slug": "provbz-91180sf",
@@ -745,7 +745,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 49.9
+   "latest_total": 51.5
+  },
+  {
+   "slug": "slf-5kk0",
+   "station_id": "5KK0:CH:SLF",
+   "resort": "Klosters",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 51.2
   },
   {
    "slug": "geo-17003",
@@ -766,26 +786,6 @@
     "2026"
    ],
    "latest_total": 49.2
-  },
-  {
-   "slug": "slf-2an0",
-   "station_id": "2AN0:CH:SLF",
-   "resort": "Andermatt",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 48.4
   },
   {
    "slug": "arpal-8017",
@@ -835,7 +835,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 45.1
+   "latest_total": 45.5
   },
   {
    "slug": "provbz-06090sf",
@@ -855,12 +855,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 39.3
+   "latest_total": 41.0
   },
   {
-   "slug": "arpal-14279",
-   "station_id": "14279:IT:ARPAL",
-   "resort": "Piani di Bobbio - Valtorta Skiarea",
+   "slug": "slf-7mz0",
+   "station_id": "7MZ0:CH:SLF",
+   "resort": "St. Moritz",
    "seasons": [
     "2015",
     "2016",
@@ -875,12 +875,32 @@
     "2025",
     "2026"
    ],
-   "latest_total": 38.6
+   "latest_total": 40.3
   },
   {
    "slug": "meteotn-7pva",
    "station_id": "7PVA:IT:METEOTN",
    "resort": "Ski Area San Pellegrino - Falcade (2 km)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 39.0
+  },
+  {
+   "slug": "arpal-14279",
+   "station_id": "14279:IT:ARPAL",
+   "resort": "Piani di Bobbio - Valtorta Skiarea",
    "seasons": [
     "2015",
     "2016",
@@ -918,6 +938,26 @@
    "latest_total": 36.2
   },
   {
+   "slug": "arpal-14252",
+   "station_id": "14252:IT:ARPAL",
+   "resort": "Skiarea Valchiavenna Madesimo/Campodolcino",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 36.0
+  },
+  {
    "slug": "nivo-07470",
    "station_id": "07470:FR:NIVO",
    "resort": "Chamonix \u2013 La Fl\u00e9g\u00e8re",
@@ -936,26 +976,6 @@
     "2026"
    ],
    "latest_total": 35.8
-  },
-  {
-   "slug": "arpal-14252",
-   "station_id": "14252:IT:ARPAL",
-   "resort": "Skiarea Valchiavenna Madesimo/Campodolcino",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 35.2
   },
   {
    "slug": "arpal-22682",
@@ -986,26 +1006,6 @@
     "2026"
    ],
    "latest_total": 33.9
-  },
-  {
-   "slug": "slf-7mz0",
-   "station_id": "7MZ0:CH:SLF",
-   "resort": "St. Moritz",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 33.2
   },
   {
    "slug": "geo-14310",
@@ -1108,6 +1108,17 @@
    "latest_total": 28.0
   },
   {
+   "slug": "geo-87",
+   "station_id": "87:AT:GEO",
+   "resort": "Seefeld",
+   "seasons": [
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 28.0
+  },
+  {
    "slug": "nivo-07856",
    "station_id": "07856:FR:NIVO",
    "resort": "Flaine",
@@ -1126,6 +1137,26 @@
     "2026"
    ],
    "latest_total": 27.6
+  },
+  {
+   "slug": "dwd-04617",
+   "station_id": "04617:DE:DWD",
+   "resort": "Skigebiet Spitzingsee - Tegernsee (4 km)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 26.8
   },
   {
    "slug": "nivo-07498",
@@ -1148,17 +1179,6 @@
    "latest_total": 26.8
   },
   {
-   "slug": "geo-87",
-   "station_id": "87:AT:GEO",
-   "resort": "Seefeld",
-   "seasons": [
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 26.8
-  },
-  {
    "slug": "provbz-78110ms",
    "station_id": "78110MS:IT:PROVBZ",
    "resort": "Carezza",
@@ -1171,26 +1191,6 @@
     "2026"
    ],
    "latest_total": 26.4
-  },
-  {
-   "slug": "dwd-04617",
-   "station_id": "04617:DE:DWD",
-   "resort": "Skigebiet Spitzingsee - Tegernsee (4 km)",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 26.0
   },
   {
    "slug": "nivo-07901",
@@ -1512,7 +1512,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 11.0
+   "latest_total": 11.4
+  },
+  {
+   "slug": "slf-1ad0",
+   "station_id": "1AD0:CH:SLF",
+   "resort": "Adelboden",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 10.7
   },
   {
    "slug": "dwd-00205",
@@ -1535,24 +1555,15 @@
    "latest_total": 10.6
   },
   {
-   "slug": "slf-1ad0",
-   "station_id": "1AD0:CH:SLF",
-   "resort": "Adelboden",
+   "slug": "geo-119",
+   "station_id": "119:AT:GEO",
+   "resort": "St. Anton am Arlberg",
    "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
     "2024",
     "2025",
     "2026"
    ],
-   "latest_total": 9.9
+   "latest_total": 8.7
   },
   {
    "slug": "dwd-03677",
@@ -1652,18 +1663,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 5.5
-  },
-  {
-   "slug": "geo-119",
-   "station_id": "119:AT:GEO",
-   "resort": "St. Anton am Arlberg",
-   "seasons": [
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 5.1
+   "latest_total": 5.9
   },
   {
    "slug": "dwd-03464",

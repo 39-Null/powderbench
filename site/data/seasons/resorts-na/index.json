@@ -26,7 +26,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 187.0
+   "latest_total": 189.0
   },
   {
    "slug": "timberline",
@@ -53,7 +53,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 125.0
+   "latest_total": 128.0
+  },
+  {
+   "slug": "49-degrees-north",
+   "station_id": "49-degrees-north:US:RESORT",
+   "resort": "49 Degrees North",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 126.0
   },
   {
    "slug": "mt-hood-meadows",
@@ -65,22 +74,13 @@
    "latest_total": 122.9
   },
   {
-   "slug": "49-degrees-north",
-   "station_id": "49-degrees-north:US:RESORT",
-   "resort": "49 Degrees North",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 119.0
-  },
-  {
    "slug": "castle-mountain",
    "station_id": "castle-mountain:CA:RESORT",
    "resort": "Castle Mountain Resort",
    "seasons": [
     "2026"
    ],
-   "latest_total": 100.0
+   "latest_total": 100.8
   },
   {
    "slug": "lake-louise",
@@ -179,7 +179,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 41.3
+   "latest_total": 41.7
   },
   {
    "slug": "monarch",
@@ -207,6 +207,15 @@
     "2026"
    ],
    "latest_total": 32.0
+  },
+  {
+   "slug": "timberline-wv",
+   "station_id": "timberline-wv:US:RESORT",
+   "resort": "Timberline WV",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 29.0
   },
   {
    "slug": "saddleback",
@@ -281,13 +290,13 @@
    "latest_total": 14.0
   },
   {
-   "slug": "timberline-wv",
-   "station_id": "timberline-wv:US:RESORT",
-   "resort": "Timberline WV",
+   "slug": "wintergreen",
+   "station_id": "wintergreen:US:RESORT",
+   "resort": "Wintergreen",
    "seasons": [
     "2026"
    ],
-   "latest_total": 13.0
+   "latest_total": 14.0
   },
   {
    "slug": "mont-orford",
@@ -383,15 +392,6 @@
    "slug": "peek-n-peak",
    "station_id": "peek-n-peak:US:RESORT",
    "resort": "Peek'n Peak",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 0.0
-  },
-  {
-   "slug": "wintergreen",
-   "station_id": "wintergreen:US:RESORT",
-   "resort": "Wintergreen",
    "seasons": [
     "2026"
    ],

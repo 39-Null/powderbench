@@ -14,8 +14,8 @@
    "qc_valid_share": 0.932
   },
   "open_round": {
-   "round_id": "2026-12-29",
-   "cutoff_utc": "2026-12-29T00:00:00+00:00"
+   "round_id": "2026-12-30",
+   "cutoff_utc": "2026-12-30T00:00:00+00:00"
   },
   "last_resolved": "2026-12-25"
  },
@@ -34,8 +34,8 @@
    "qc_valid_share": 0.003
   },
   "open_round": {
-   "round_id": "2026-12-29",
-   "cutoff_utc": "2026-12-29T00:00:00+00:00"
+   "round_id": "2026-12-30",
+   "cutoff_utc": "2026-12-30T00:00:00+00:00"
   },
   "last_resolved": "2026-12-22"
  },
@@ -54,8 +54,8 @@
    "qc_valid_share": 0.659
   },
   "open_round": {
-   "round_id": "2026-12-29",
-   "cutoff_utc": "2026-12-29T00:00:00+00:00"
+   "round_id": "2026-12-30",
+   "cutoff_utc": "2026-12-30T00:00:00+00:00"
   },
   "last_resolved": "2026-12-24"
  },
@@ -73,18 +73,18 @@
    "last_round": "2026-12-24",
    "qc_valid_share": 0.819,
    "latest_scrape": {
-    "at": "2026-12-27T20:33:01+00:00",
+    "at": "2026-12-28T20:37:07+00:00",
     "status": {
-     "ok": 40,
-     "no_report": 6,
+     "ok": 39,
+     "no_report": 7,
      "stale": 1,
      "http_error": 1
     }
    }
   },
   "open_round": {
-   "round_id": "2026-12-29",
-   "cutoff_utc": "2026-12-29T00:00:00+00:00"
+   "round_id": "2026-12-30",
+   "cutoff_utc": "2026-12-30T00:00:00+00:00"
   },
   "last_resolved": "2026-12-24"
  },
@@ -199,7 +199,7 @@
    "last_round": "2026-10-31",
    "qc_valid_share": 0.692,
    "latest_scrape": {
-    "at": "2026-12-28T13:07:20+00:00",
+    "at": "2026-12-28T20:37:07+00:00",
     "status": {
      "no_report": 3,
      "ok": 9

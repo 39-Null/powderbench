@@ -2,26 +2,6 @@
  "season_start_month": 10,
  "stations": [
   {
-   "slug": "jma-31482",
-   "station_id": "31482:JP:JMA",
-   "resort": "Hakkoda (Sukayu)",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 130.3
-  },
-  {
    "slug": "jma-16217",
    "station_id": "16217:JP:JMA",
    "resort": "Niseko United (8 km)",
@@ -39,7 +19,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 122.4
+   "latest_total": 132.7
+  },
+  {
+   "slug": "jma-31482",
+   "station_id": "31482:JP:JMA",
+   "resort": "Hakkoda (Sukayu)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 132.7
   },
   {
    "slug": "jma-16286",
@@ -59,7 +59,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 113.0
+   "latest_total": 115.4
   },
   {
    "slug": "jma-12442",
@@ -79,7 +79,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 90.6
+   "latest_total": 90.2
   },
   {
    "slug": "jma-14163",
@@ -102,6 +102,26 @@
    "latest_total": 66.9
   },
   {
+   "slug": "jma-69152",
+   "station_id": "69152:JP:JMA",
+   "resort": "Daisen White Resort",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 60.6
+  },
+  {
    "slug": "jma-12626",
    "station_id": "12626:JP:JMA",
    "resort": "Furano ski resort (5 km)",
@@ -122,26 +142,6 @@
    "latest_total": 60.2
   },
   {
-   "slug": "jma-69152",
-   "station_id": "69152:JP:JMA",
-   "resort": "Daisen White Resort",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 57.9
-  },
-  {
    "slug": "jma-48141",
    "station_id": "48141:JP:JMA",
    "resort": "Hakuba Happo One (3 km)",
@@ -159,7 +159,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 42.9
+   "latest_total": 49.2
   },
   {
    "slug": "jma-48097",
@@ -179,7 +179,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 40.2
+   "latest_total": 46.1
   },
   {
    "slug": "jma-48061",
@@ -199,7 +199,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 39.4
+   "latest_total": 40.2
   },
   {
    "slug": "jma-36276",
@@ -219,7 +219,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 28.3
+   "latest_total": 30.7
   },
   {
    "slug": "jma-48031",
@@ -239,7 +239,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 25.6
+   "latest_total": 28.7
   },
   {
    "slug": "jma-42121",
@@ -259,7 +259,27 @@
     "2025",
     "2026"
    ],
-   "latest_total": 24.8
+   "latest_total": 25.2
+  },
+  {
+   "slug": "jma-42046",
+   "station_id": "42046:JP:JMA",
+   "resort": "Hodaigi Ski Resort (4 km)",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 23.6
   },
   {
    "slug": "jma-48191",
@@ -302,26 +322,6 @@
    "latest_total": 23.2
   },
   {
-   "slug": "jma-42046",
-   "station_id": "42046:JP:JMA",
-   "resort": "Hodaigi Ski Resort (4 km)",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 22.0
-  },
-  {
    "slug": "jma-48216",
    "station_id": "48216:JP:JMA",
    "resort": "Sugadaira Taro Area",
@@ -342,9 +342,9 @@
    "latest_total": 22.0
   },
   {
-   "slug": "jma-54816",
-   "station_id": "54816:JP:JMA",
-   "resort": "Akakura Onsen Ski Area (6 km)",
+   "slug": "jma-67136",
+   "station_id": "67136:JP:JMA",
+   "resort": "Geihoku Kokusai (5 km)",
    "seasons": [
     "2015",
     "2016",
@@ -359,12 +359,12 @@
     "2025",
     "2026"
    ],
-   "latest_total": 19.7
+   "latest_total": 21.7
   },
   {
-   "slug": "jma-67136",
-   "station_id": "67136:JP:JMA",
-   "resort": "Geihoku Kokusai (5 km)",
+   "slug": "jma-54816",
+   "station_id": "54816:JP:JMA",
+   "resort": "Akakura Onsen Ski Area (6 km)",
    "seasons": [
     "2015",
     "2016",
@@ -399,7 +399,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 12.6
+   "latest_total": 13.0
   },
   {
    "slug": "jma-52051",
@@ -419,7 +419,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 10.6
+   "latest_total": 12.2
   },
   {
    "slug": "jma-67151",
@@ -439,7 +439,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 6.7
+   "latest_total": 9.8
   },
   {
    "slug": "jma-42091",

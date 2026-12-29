@@ -97,6 +97,25 @@
    "latest_total": 66.4
   },
   {
+   "slug": "nohrsc-taac1",
+   "station_id": "TAAC1:CA:NOHRSC",
+   "resort": "Homewood Ski Area (4 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 57.7
+  },
+  {
    "slug": "nohrsc-ca-ed-9",
    "station_id": "CA-ED-9:CA:NOHRSC",
    "resort": "Homewood Ski Area (4 km)",
@@ -114,25 +133,6 @@
     "2026"
    ],
    "latest_total": 57.6
-  },
-  {
-   "slug": "nohrsc-taac1",
-   "station_id": "TAAC1:CA:NOHRSC",
-   "resort": "Homewood Ski Area (4 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 56.6
   },
   {
    "slug": "nohrsc-auda2",
@@ -173,6 +173,25 @@
    "latest_total": 50.4
   },
   {
+   "slug": "nohrsc-clxc2",
+   "station_id": "CLXC2:CO:NOHRSC",
+   "resort": "Ski Cooper (9 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 47.9
+  },
+  {
    "slug": "nohrsc-mwn",
    "station_id": "MWN:NH:NOHRSC",
    "resort": "Wildcat Mountain (5 km)",
@@ -190,25 +209,6 @@
     "2026"
    ],
    "latest_total": 47.6
-  },
-  {
-   "slug": "nohrsc-clxc2",
-   "station_id": "CLXC2:CO:NOHRSC",
-   "resort": "Ski Cooper (9 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 47.5
   },
   {
    "slug": "nohrsc-tahc1",
@@ -360,6 +360,25 @@
    "latest_total": 32.9
   },
   {
+   "slug": "nohrsc-ecba2",
+   "station_id": "ECBA2:AK:NOHRSC",
+   "resort": "Eaglecrest Ski Area",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 31.4
+  },
+  {
    "slug": "nohrsc-ognu1",
    "station_id": "OGNU1:UT:NOHRSC",
    "resort": "Nordic Valley Resort (Wolf Mountain) (6 km)",
@@ -382,25 +401,6 @@
    "slug": "nohrsc-bocc1",
    "station_id": "BOCC1:CA:NOHRSC",
    "resort": "Boca",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 28.4
-  },
-  {
-   "slug": "nohrsc-ecba2",
-   "station_id": "ECBA2:AK:NOHRSC",
-   "resort": "Eaglecrest Ski Area",
    "seasons": [
     "2016",
     "2017",
@@ -558,7 +558,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 20.9
+   "latest_total": 21.0
   },
   {
    "slug": "nohrsc-cldn5",
@@ -801,7 +801,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 15.4
+   "latest_total": 15.9
   },
   {
    "slug": "nohrsc-tktw1",
@@ -897,6 +897,25 @@
     "2026"
    ],
    "latest_total": 13.3
+  },
+  {
+   "slug": "nohrsc-nfkw4",
+   "station_id": "NFKW4:WY:NOHRSC",
+   "resort": "Sleeping Giant Winter Sports Area (2 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 13.2
   },
   {
    "slug": "nohrsc-ny-lw-3",
@@ -1216,6 +1235,25 @@
    "latest_total": 11.0
   },
   {
+   "slug": "nohrsc-leas2",
+   "station_id": "LEAS2:SD:NOHRSC",
+   "resort": "Terry Peak Ski Area (5 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 11.0
+  },
+  {
    "slug": "nohrsc-vt-ol-1",
    "station_id": "VT-OL-1:VT:NOHRSC",
    "resort": "Jay Peak Resort (7 km)",
@@ -1252,44 +1290,6 @@
     "2026"
    ],
    "latest_total": 10.4
-  },
-  {
-   "slug": "nohrsc-nfkw4",
-   "station_id": "NFKW4:WY:NOHRSC",
-   "resort": "Sleeping Giant Winter Sports Area (2 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 10.2
-  },
-  {
-   "slug": "nohrsc-leas2",
-   "station_id": "LEAS2:SD:NOHRSC",
-   "resort": "Terry Peak Ski Area (5 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 10.0
   },
   {
    "slug": "nohrsc-ut-sm-12",
@@ -1628,7 +1628,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 5.9
+   "latest_total": 6.0
   },
   {
    "slug": "nohrsc-md-gr-4",
