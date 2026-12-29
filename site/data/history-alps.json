@@ -1492,5 +1492,37 @@
    "open-powder-ensemble": 52.73,
    "open-powder-ml": 50.29
   }
+ },
+ {
+  "round_id": "2026-12-25",
+  "biggest_24h": {
+   "station_id": "82:AT:GEO",
+   "resort": "Wei\u00dfsee Gletscherwelt",
+   "inches": 28.0
+  },
+  "qc": {
+   "station_horizons_valid": 1815,
+   "station_horizons_voided": 324
+  },
+  "teams": {
+   "baseline-aifs": -47.17,
+   "baseline-arome": 5.32,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": -56.45,
+   "baseline-ecmwf": -81.35,
+   "baseline-gem": -45.66,
+   "baseline-gfs": -122.76,
+   "baseline-icon": -140.49,
+   "baseline-openmeteo": -139.35,
+   "baseline-persistence": -10.14,
+   "baseline-ukmo": -55.46,
+   "baseline-zeros": -1.56,
+   "deep-powder": 8.43,
+   "house-analog": -104.9,
+   "house-blend": -112.56,
+   "house-gbm": -180.41,
+   "open-powder-ensemble": -51.22,
+   "open-powder-ml": -71.82
+  }
  }
 ]

@@ -113,7 +113,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 57.7
+   "latest_total": 60.0
   },
   {
    "slug": "nohrsc-ca-ed-9",
@@ -132,7 +132,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 57.6
+   "latest_total": 59.9
   },
   {
    "slug": "nohrsc-mwn",
@@ -192,6 +192,25 @@
    "latest_total": 50.4
   },
   {
+   "slug": "nohrsc-tahc1",
+   "station_id": "TAHC1:CA:NOHRSC",
+   "resort": "Granlibakken Ski Resort (2 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 49.0
+  },
+  {
    "slug": "nohrsc-clxc2",
    "station_id": "CLXC2:CO:NOHRSC",
    "resort": "Ski Cooper (9 km)",
@@ -209,25 +228,6 @@
     "2026"
    ],
    "latest_total": 47.9
-  },
-  {
-   "slug": "nohrsc-tahc1",
-   "station_id": "TAHC1:CA:NOHRSC",
-   "resort": "Granlibakken Ski Resort (2 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 47.5
   },
   {
    "slug": "nohrsc-bkbw2",
@@ -523,6 +523,25 @@
    "latest_total": 25.0
   },
   {
+   "slug": "nohrsc-ca-nv-47",
+   "station_id": "CA-NV-47:CA:NOHRSC",
+   "resort": "Truckee 5.9 Ene",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 24.6
+  },
+  {
    "slug": "nohrsc-id-am-2",
    "station_id": "ID-AM-2:ID:NOHRSC",
    "resort": "Little Ski Hill (1 km)",
@@ -540,25 +559,6 @@
     "2026"
    ],
    "latest_total": 24.3
-  },
-  {
-   "slug": "nohrsc-ca-nv-47",
-   "station_id": "CA-NV-47:CA:NOHRSC",
-   "resort": "Truckee 5.9 Ene",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 24.1
   },
   {
    "slug": "nohrsc-rgnm1",
@@ -861,6 +861,25 @@
    "latest_total": 15.3
   },
   {
+   "slug": "nohrsc-tktw1",
+   "station_id": "TKTW1:WA:NOHRSC",
+   "resort": "Tonasket 11Ne",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 15.2
+  },
+  {
    "slug": "nohrsc-vt-ol-1",
    "station_id": "VT-OL-1:VT:NOHRSC",
    "resort": "Jay Peak Resort (7 km)",
@@ -878,25 +897,6 @@
     "2026"
    ],
    "latest_total": 15.0
-  },
-  {
-   "slug": "nohrsc-tktw1",
-   "station_id": "TKTW1:WA:NOHRSC",
-   "resort": "Tonasket 11Ne",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 14.7
   },
   {
    "slug": "nohrsc-vt-ws-41",
@@ -1008,6 +1008,25 @@
    "latest_total": 13.2
   },
   {
+   "slug": "nohrsc-invn2",
+   "station_id": "INVN2:NV:NOHRSC",
+   "resort": "Diamond Peak (2 km)",
+   "seasons": [
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 13.0
+  },
+  {
    "slug": "nohrsc-ny-lw-3",
    "station_id": "NY-LW-3:NY:NOHRSC",
    "resort": "Snow Ridge (7 km)",
@@ -1063,25 +1082,6 @@
     "2026"
    ],
    "latest_total": 12.8
-  },
-  {
-   "slug": "nohrsc-invn2",
-   "station_id": "INVN2:NV:NOHRSC",
-   "resort": "Diamond Peak (2 km)",
-   "seasons": [
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 12.6
   },
   {
    "slug": "nohrsc-mn-ck-3",

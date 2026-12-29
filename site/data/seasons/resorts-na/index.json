@@ -8,7 +8,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 199.0
+   "latest_total": 201.0
   },
   {
    "slug": "sugar-bowl",
@@ -17,7 +17,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 194.0
+   "latest_total": 198.0
   },
   {
    "slug": "mt-baker",
@@ -26,7 +26,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 189.0
+   "latest_total": 194.0
   },
   {
    "slug": "timberline",
@@ -35,7 +35,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 179.0
+   "latest_total": 180.0
   },
   {
    "slug": "alta",
@@ -71,7 +71,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 122.9
+   "latest_total": 125.0
   },
   {
    "slug": "castle-mountain",
@@ -98,7 +98,7 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 78.0
+   "latest_total": 79.0
   },
   {
    "slug": "bogus-basin",
@@ -146,6 +146,15 @@
    "latest_total": 55.0
   },
   {
+   "slug": "silver-star",
+   "station_id": "silver-star:CA:RESORT",
+   "resort": "SilverStar Mountain Resort",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 51.1
+  },
+  {
    "slug": "marmot-basin",
    "station_id": "marmot-basin:CA:RESORT",
    "resort": "Marmot Basin",
@@ -153,15 +162,6 @@
     "2026"
    ],
    "latest_total": 50.7
-  },
-  {
-   "slug": "silver-star",
-   "station_id": "silver-star:CA:RESORT",
-   "resort": "SilverStar Mountain Resort",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 48.4
   },
   {
    "slug": "discovery-basin",
@@ -200,6 +200,33 @@
    "latest_total": 33.0
   },
   {
+   "slug": "timberline-wv",
+   "station_id": "timberline-wv:US:RESORT",
+   "resort": "Timberline WV",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 33.0
+  },
+  {
+   "slug": "le-massif",
+   "station_id": "le-massif:CA:RESORT",
+   "resort": "Le Massif",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 32.2
+  },
+  {
+   "slug": "jay-peak",
+   "station_id": "jay-peak:US:RESORT",
+   "resort": "Jay Peak",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 32.0
+  },
+  {
    "slug": "red-river",
    "station_id": "red-river:US:RESORT",
    "resort": "Red River",
@@ -209,31 +236,13 @@
    "latest_total": 32.0
   },
   {
-   "slug": "timberline-wv",
-   "station_id": "timberline-wv:US:RESORT",
-   "resort": "Timberline WV",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 29.0
-  },
-  {
    "slug": "saddleback",
    "station_id": "saddleback:US:RESORT",
    "resort": "Saddleback",
    "seasons": [
     "2026"
    ],
-   "latest_total": 28.0
-  },
-  {
-   "slug": "le-massif",
-   "station_id": "le-massif:CA:RESORT",
-   "resort": "Le Massif",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 27.5
+   "latest_total": 32.0
   },
   {
    "slug": "sundance",
@@ -243,15 +252,6 @@
     "2026"
    ],
    "latest_total": 27.0
-  },
-  {
-   "slug": "jay-peak",
-   "station_id": "jay-peak:US:RESORT",
-   "resort": "Jay Peak",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 26.0
   },
   {
    "slug": "montana-snowbowl",
@@ -269,7 +269,16 @@
    "seasons": [
     "2026"
    ],
-   "latest_total": 20.5
+   "latest_total": 25.5
+  },
+  {
+   "slug": "ragged",
+   "station_id": "ragged:US:RESORT",
+   "resort": "Ragged",
+   "seasons": [
+    "2026"
+   ],
+   "latest_total": 19.0
   },
   {
    "slug": "blacktail",
@@ -281,13 +290,13 @@
    "latest_total": 16.0
   },
   {
-   "slug": "ragged",
-   "station_id": "ragged:US:RESORT",
-   "resort": "Ragged",
+   "slug": "mont-orford",
+   "station_id": "mont-orford:CA:RESORT",
+   "resort": "Mont Orford",
    "seasons": [
     "2026"
    ],
-   "latest_total": 14.0
+   "latest_total": 14.9
   },
   {
    "slug": "wintergreen",
@@ -299,13 +308,13 @@
    "latest_total": 14.0
   },
   {
-   "slug": "mont-orford",
-   "station_id": "mont-orford:CA:RESORT",
-   "resort": "Mont Orford",
+   "slug": "magic-mountain",
+   "station_id": "magic-mountain:US:RESORT",
+   "resort": "Magic Mountain",
    "seasons": [
     "2026"
    ],
-   "latest_total": 10.2
+   "latest_total": 10.0
   },
   {
    "slug": "shanty-creek",
@@ -342,15 +351,6 @@
     "2026"
    ],
    "latest_total": 7.5
-  },
-  {
-   "slug": "magic-mountain",
-   "station_id": "magic-mountain:US:RESORT",
-   "resort": "Magic Mountain",
-   "seasons": [
-    "2026"
-   ],
-   "latest_total": 7.0
   },
   {
    "slug": "showdown",

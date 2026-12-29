@@ -73,10 +73,10 @@
    "last_round": "2026-12-25",
    "qc_valid_share": 0.799,
    "latest_scrape": {
-    "at": "2026-12-28T20:37:07+00:00",
+    "at": "2026-12-29T20:51:56+00:00",
     "status": {
-     "ok": 39,
-     "no_report": 7,
+     "ok": 40,
+     "no_report": 6,
      "stale": 1,
      "http_error": 1
     }
@@ -97,16 +97,16 @@
   "measured": true,
   "n_stations": 713,
   "n_featured": 89,
-  "n_rounds_resolved": 53,
+  "n_rounds_resolved": 54,
   "health": {
-   "last_round": "2026-12-24",
-   "qc_valid_share": 0.857
+   "last_round": "2026-12-25",
+   "qc_valid_share": 0.849
   },
   "open_round": {
    "round_id": "2026-12-31",
    "cutoff_utc": "2026-12-30T21:00:00+00:00"
   },
-  "last_resolved": "2026-12-24"
+  "last_resolved": "2026-12-25"
  },
  {
   "name": "japan",
@@ -199,7 +199,7 @@
    "last_round": "2026-10-31",
    "qc_valid_share": 0.692,
    "latest_scrape": {
-    "at": "2026-12-29T13:02:25+00:00",
+    "at": "2026-12-29T20:51:56+00:00",
     "status": {
      "no_report": 3,
      "ok": 9
