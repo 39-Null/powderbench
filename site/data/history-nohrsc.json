@@ -704,5 +704,37 @@
    "house-blend": 16.13,
    "open-powder-ml": 10.33
   }
+ },
+ {
+  "round_id": "2026-12-25",
+  "biggest_24h": {
+   "station_id": "NY-GN-13:NY:NOHRSC",
+   "resort": "Batavia 3.4 Wsw",
+   "inches": 6.5
+  },
+  "qc": {
+   "station_horizons_valid": 6000,
+   "station_horizons_voided": 2694
+  },
+  "teams": {
+   "baseline-aifs": -17.42,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": -16.48,
+   "baseline-ecmwf": -10.77,
+   "baseline-gem": -16.47,
+   "baseline-gfs": -73.98,
+   "baseline-icon": -19.2,
+   "baseline-nbm": -57.13,
+   "baseline-ndfd": -146.07,
+   "baseline-openmeteo": -61.93,
+   "baseline-persistence": -283.88,
+   "baseline-ukmo": 1.64,
+   "baseline-wpc": -141.04,
+   "baseline-zeros": -4.55,
+   "chasing-powder": -7.51,
+   "deep-powder": -21.52,
+   "house-blend": -46.24,
+   "open-powder-ml": -13.17
+  }
  }
 ]

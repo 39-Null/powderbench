@@ -58,7 +58,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 115.0
+   "latest_total": 115.8
   },
   {
    "slug": "slf-4la0",
@@ -198,7 +198,7 @@
     "2025",
     "2026"
    ],
-   "latest_total": 87.6
+   "latest_total": 88.0
   },
   {
    "slug": "lwdt-miog2",
@@ -630,6 +630,26 @@
    "latest_total": 56.2
   },
   {
+   "slug": "slf-1gb0",
+   "station_id": "1GB0:CH:SLF",
+   "resort": "Grindelwald",
+   "seasons": [
+    "2015",
+    "2016",
+    "2017",
+    "2018",
+    "2019",
+    "2020",
+    "2021",
+    "2022",
+    "2023",
+    "2024",
+    "2025",
+    "2026"
+   ],
+   "latest_total": 55.5
+  },
+  {
    "slug": "provbz-00390sf",
    "station_id": "00390SF:IT:PROVBZ",
    "resort": "Sch\u00f6neben - Belpiano, Sch\u00f6neben",
@@ -668,26 +688,6 @@
     "2026"
    ],
    "latest_total": 54.8
-  },
-  {
-   "slug": "slf-1gb0",
-   "station_id": "1GB0:CH:SLF",
-   "resort": "Grindelwald",
-   "seasons": [
-    "2015",
-    "2016",
-    "2017",
-    "2018",
-    "2019",
-    "2020",
-    "2021",
-    "2022",
-    "2023",
-    "2024",
-    "2025",
-    "2026"
-   ],
-   "latest_total": 54.7
   },
   {
    "slug": "meteotn-43bu",

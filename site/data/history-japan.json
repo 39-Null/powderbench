@@ -880,5 +880,36 @@
    "house-gbm": 51.32,
    "open-powder-ml": 48.11
   }
+ },
+ {
+  "round_id": "2026-12-26",
+  "biggest_24h": {
+   "station_id": "69152:JP:JMA",
+   "resort": "Daisen White Resort",
+   "inches": 30.7
+  },
+  "qc": {
+   "station_horizons_valid": 783,
+   "station_horizons_voided": 12
+  },
+  "teams": {
+   "baseline-aifs": 2.7,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 21.39,
+   "baseline-ecmwf": 26.75,
+   "baseline-gem": 8.15,
+   "baseline-gfs": 33.52,
+   "baseline-icon": 19.21,
+   "baseline-jma": 32.74,
+   "baseline-openmeteo": 31.07,
+   "baseline-persistence": -17.69,
+   "baseline-ukmo": 36.19,
+   "baseline-zeros": -35.64,
+   "deep-powder": 49.66,
+   "house-analog": 47.5,
+   "house-blend": 48.98,
+   "house-gbm": 47.78,
+   "open-powder-ml": 47.95
+  }
  }
 ]

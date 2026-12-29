@@ -1829,5 +1829,38 @@
    "open-powder-ensemble": 33.57,
    "open-powder-ml": 29.32
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "1108906:BC:ECCC",
+   "resort": "Whistler Blackcomb",
+   "inches": 16.1
+  },
+  "qc": {
+   "station_horizons_valid": 764,
+   "station_horizons_voided": 4141
+  },
+  "teams": {
+   "baseline-aifs": 40.78,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 28.37,
+   "baseline-ecmwf": 26.98,
+   "baseline-gem": 10.96,
+   "baseline-gfs": 14.86,
+   "baseline-icon": 23.63,
+   "baseline-nbm": 46.64,
+   "baseline-ndfd": 23.14,
+   "baseline-openmeteo": 28.95,
+   "baseline-persistence": -22.16,
+   "baseline-ukmo": 5.96,
+   "baseline-zeros": -32.84,
+   "deep-powder": 49.43,
+   "house-analog": 33.49,
+   "house-blend": 35.25,
+   "house-gbm": 36.96,
+   "open-powder-ensemble": 51.34,
+   "open-powder-ml": 39.71
+  }
  }
 ]

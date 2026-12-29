@@ -724,5 +724,35 @@
    "house-blend": 42.09,
    "open-powder-ml": 15.75
   }
+ },
+ {
+  "round_id": "2026-12-23",
+  "biggest_24h": {
+   "station_id": "09285400:FR:MF",
+   "resort": "Port D'Aula-Nivose",
+   "inches": 9.8
+  },
+  "qc": {
+   "station_horizons_valid": 336,
+   "station_horizons_voided": 33
+  },
+  "teams": {
+   "baseline-aifs": 21.85,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 49.57,
+   "baseline-ecmwf": 54.23,
+   "baseline-gem": 34.6,
+   "baseline-gfs": -1.54,
+   "baseline-icon": 55.5,
+   "baseline-openmeteo": 55.66,
+   "baseline-persistence": -55.37,
+   "baseline-ukmo": 5.66,
+   "baseline-zeros": -12.29,
+   "deep-powder": 8.97,
+   "house-analog": 38.6,
+   "house-blend": 56.65,
+   "house-gbm": 46.49,
+   "open-powder-ml": 50.11
+  }
  }
 ]

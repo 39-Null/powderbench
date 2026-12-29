@@ -1618,5 +1618,40 @@
    "open-powder-ensemble": 46.16,
    "open-powder-ml": 48.56
   }
+ },
+ {
+  "round_id": "2026-12-25",
+  "biggest_24h": {
+   "station_id": "lookout-pass:US:RESORT",
+   "resort": "Lookout Pass Ski & Recreation Area",
+   "inches": 8.0
+  },
+  "qc": {
+   "station_horizons_valid": 115,
+   "station_horizons_voided": 29
+  },
+  "teams": {
+   "baseline-aifs": 14.7,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 26.34,
+   "baseline-ecmwf": 18.23,
+   "baseline-gem": 34.77,
+   "baseline-gfs": 23.74,
+   "baseline-icon": 18.24,
+   "baseline-nbm": 26.66,
+   "baseline-ndfd": 8.67,
+   "baseline-openmeteo": 23.6,
+   "baseline-persistence": -26.17,
+   "baseline-ukmo": 14.46,
+   "baseline-wpc": 36.36,
+   "baseline-zeros": -9.7,
+   "chasing-powder": 39.5,
+   "deep-powder": 30.85,
+   "house-analog": 25.42,
+   "house-blend": 32.08,
+   "house-gbm": 30.57,
+   "open-powder-ensemble": 36.8,
+   "open-powder-ml": 36.63
+  }
  }
 ]

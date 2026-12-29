@@ -2348,5 +2348,39 @@
    "open-powder-ensemble": 52.52,
    "open-powder-ml": 49.82
   }
+ },
+ {
+  "round_id": "2026-12-26",
+  "biggest_24h": {
+   "station_id": "652:NV:SNTL",
+   "resort": "Mt. Rose",
+   "inches": 21.0
+  },
+  "qc": {
+   "station_horizons_valid": 2964,
+   "station_horizons_voided": 150
+  },
+  "teams": {
+   "baseline-aifs": 40.0,
+   "baseline-climatology": 0.0,
+   "baseline-consensus": 41.59,
+   "baseline-ecmwf": 35.64,
+   "baseline-gem": 12.29,
+   "baseline-gfs": 40.72,
+   "baseline-icon": 38.64,
+   "baseline-nbm": 26.62,
+   "baseline-ndfd": 21.39,
+   "baseline-openmeteo": 36.05,
+   "baseline-persistence": -12.18,
+   "baseline-ukmo": 36.11,
+   "baseline-wpc": 36.09,
+   "baseline-zeros": -6.2,
+   "deep-powder": 53.13,
+   "house-analog": 41.31,
+   "house-blend": 47.05,
+   "house-gbm": 44.75,
+   "open-powder-ensemble": 54.6,
+   "open-powder-ml": 55.92
+  }
  }
 ]
